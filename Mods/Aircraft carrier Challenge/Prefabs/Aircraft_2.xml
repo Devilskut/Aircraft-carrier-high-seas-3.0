@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<prefab>
+  <property name="CopyAirBlocks" value="True" />
+  <property name="AllowTopSoilDecorations" value="True" />
+  <property name="TraderArea" value="False" />
+  <property name="ExcludeDistantPOIMesh" value="False" />
+  <property name="ExcludePOICulling" value="False" />
+  <property name="QuestTags" value="desert, snow, wasteland, pineforest" />
+  <property name="DifficultyTier" value="5" />
+  <property name="YOffset" value="-20" />
+  <property name="DistantPOIYOffset" value="0" />
+  <property name="AllowedBiomes" value="snow,desert,pineforest,wasteland" />
+  <property name="EditorGroups" value="any" />
+  <property name="SleeperVolumeStart" value="96, 13, 58#117, 13, 58#27, 11, 73#156, 13, 58#156, 17, 58#144, 8, 50#59, 11, 39#44, 11, 41#37, 7, 58#38, 11, 42#35, 11, 42#32, 11, 42#26, 11, 42#27, 11, 61#32, 11, 62#34, 7, 31#32, 7, 68#40, 3, 50#54, 1, 68#61, 1, 39#52, 3, 38#51, 3, 49#145, 1, 45#145, 1, 40#122, 1, 39#123, 1, 45#122, 3, 53#122, 7, 39#99, 1, 39#99, 3, 46#100, 7, 39#72, 11, 39#73, 16, 37#57, 16, 37#52, 7, 48#140, 1, 74#94, 5, 77#103, 20, 12#27, 17, 80#64, 28, 77#54, 27, 19#40, 20, 29#52, 20, 61#76, 20, 55#23, 24, 40#56, 20, 54#50, 20, 31#60, 25, 40#92, 20, 33#98, 24, 64#92, 20, 59#125, 20, 34#148, 20, 36#133, 29, 45#162, 22, 26#145, 20, 31#143, 26, 23#163, 26, 64#121, 20, 80#113, 25, 79#97, 20, 80#109, 17, 80#55, 29, 39#78, 29, 30#88, 29, 22#161, 28, 28#160, 20, 28#133, 16, 33#145, 16, 33#160, 16, 33#110, 15, 39#97, 16, 39#87, 16, 36#87, 16, 53#46, 16, 36#27, 16, 55#26, 16, 36#96, 17, 56#96, 16, 46#112, 16, 49#112, 17, 57#133, 17, 58#144, 17, 58#99, 27, 85#95, 17, 79#26, 22, 25#88, 25, 27#144, 8, 38#39, 7, 33#40, 4, 65#3, 20, 38#50, 25, 79#90, 12, 57#115, 12, 49#126, 12, 49#138, 12, 49#151, 12, 49#108, 32, 76#27, 29, 40#89, 12, 39#85, 11, 66#110, 12, 38#135, 12, 38#150, 12, 38#67, 20, 77#79, 2, 43#75, 5, 63#132, 32, 21#127, 32, 64#33, 26, 75#28, 26, 70#29, 20, 36#25, 26, 18#28, 22, 88#70, 5, 51#51, 17, 79#32, 20, 50#72, 20, 66#47, 26, 71#36, 32, 18#55, 32, 18#126, 24, 62" />
+  <property name="SleeperVolumeSize" value="21, 3, 21#39, 3, 21#8, 2, 5#25, 3, 21#17, 2, 19#20, 3, 28#12, 3, 37#14, 2, 22#13, 3, 10#6, 3, 31#3, 3, 19#3, 3, 11#5, 3, 12#5, 3, 12#5, 3, 11#16, 3, 28#17, 3, 5#10, 3, 15#44, 4, 8#37, 4, 29#9, 4, 9#10, 3, 17#19, 4, 28#18, 4, 5#23, 4, 6#21, 1, 12#20, 4, 22#21, 3, 12#21, 2, 17#21, 4, 30#20, 3, 12#14, 3, 37#12, 3, 38#15, 2, 36#8, 3, 20#7, 2, 2#51, 2, 2#29, 13, 26#24, 7, 7#3, 3, 11#34, 3, 11#13, 7, 10#19, 8, 16#19, 8, 26#5, 3, 10#21, 8, 7#45, 1, 30#31, 3, 13#36, 1, 26#29, 4, 17#38, 1, 20#26, 4, 46#17, 3, 41#33, 1, 19#14, 6, 9#19, 6, 52#17, 2, 29#13, 2, 15#49, 10, 15#7, 6, 14#23, 4, 7#57, 2, 4#78, 1, 27#25, 1, 10#15, 1, 6#10, 2, 8#17, 3, 9#12, 2, 18#15, 3, 17#16, 3, 17#22, 3, 9#13, 3, 7#8, 3, 17#8, 3, 17#9, 3, 37#19, 3, 17#19, 3, 21#15, 2, 18#13, 3, 10#18, 2, 7#17, 2, 19#10, 2, 18#11, 2, 18#13, 3, 10#13, 2, 5#12, 3, 9#12, 3, 9#21, 3, 12#5, 3, 11#11, 2, 8#24, 3, 36#14, 4, 10#5, 3, 9#10, 3, 8#11, 3, 8#11, 3, 8#9, 3, 8#41, 7, 26#39, 1, 31#21, 3, 16#15, 4, 15#18, 3, 15#12, 3, 13#16, 3, 18#30, 13, 34#15, 7, 20#15, 3, 15#35, 5, 29#22, 6, 15#16, 1, 12#9, 1, 5#21, 7, 13#27, 6, 22#22, 4, 11#6, 4, 10#16, 6, 11#18, 3, 19#4, 3, 9#5, 5, 7#18, 9, 21#20, 9, 21#33, 5, 17" />
+  <property name="SleeperVolumeGroup" value="GroupGenericZombie,5,6,GroupAbandonedHouse,9,15,GroupLabWorker,2,3,GroupNightClub,7,10,GroupGhostTown,7,8,GroupZomSoldier,8,12,GroupZomSoldier,7,13,GroupZomSoldier,8,9,GroupLabWorker,4,5,GroupHospital,4,5,GroupHospital,3,4,GroupHospital,2,3,GroupHospital,2,3,GroupHospital,2,4,GroupHospital,1,3,GroupHospital,5,6,GroupZomSoldier,3,4,GroupLabWorker,3,5,ZomUtilityWorker,5,6,ZomUtilityWorker,9,17,ZomUtilityWorker,2,4,ZomUtilityWorker,4,8,ZomUtilityWorker,5,11,ZomUtilityWorker,2,4,ZomHazMatOnly,5,6,ZomUtilityWorker,4,8,GroupZomPoliceCarHorde,9,10,GroupLabWorker,5,9,ZomHazMatOnly,7,9,GroupZomBadassOnly,8,9,GroupLabWorker,9,10,GroupLabWorker,5,10,GroupLabWorker,3,6,GroupZomSoldier,9,10,GroupLabWorker,3,6,GroupZomBadassOnly,1,3,GroupZomSoldier,2,4,GroupGenericZombie,8,9,GroupZomSoldier,3,4,GroupZomSoldier,2,4,ZomUtilityWorker,3,4,GroupGenericZombie,2,3,zombieUtilityWorker,6,7,zombieSoldier,5,6,GroupGenericZombie,1,2,zombieScreamer,1,2,GroupLabWorker,5,6,zombieSoldierFeral,4,5,zombieUtilityWorker,7,8,GroupGenericZombie,5,6,zombieUtilityWorker,7,8,GroupNightClub,6,7,GroupGenericZombie,6,7,GroupGenericZombie,5,6,GroupSpecialInfected,3,4,GroupGenericZombie,6,7,GroupZomSoldier,4,5,ZomUtilityWorker,8,9,GroupSpecialInfected,3,4,ZomUtilityWorker,4,5,ZomUtilityWorker,1,2,GroupZomSoldier,6,7,ZomUtilityWorker,6,7,ZomUtilityWorker,1,3,ZomUtilityWorker,4,5,ZomUtilityWorker,2,4,GroupHospital,2,3,GroupZomSoldier,2,3,GroupZomSoldier,2,3,GroupZomSoldier,2,4,GroupZomSoldier,3,5,GroupZomSoldier,4,5,GroupZomSoldier,2,5,GroupZomSoldier,2,5,GroupZomSoldier,2,4,GroupZomSoldier,3,4,GroupZomSoldier,5,6,GroupZomSoldier,7,8,GroupZomSoldier,4,5,GroupZomSoldier,2,3,GroupZomSoldier,4,5,ZomUtilityWorker,2,4,GroupZomSoldier,3,6,GroupAbandonedHouse,2,3,ZomUtilityWorker,1,2,GroupBikerBar,4,5,GroupAbandonedHouse,6,7,ZomUtilityWorker,6,7,ZomLumberJack,1,2,zombieBurnt,3,4,animalWolf,3,4,GroupBikerBar,6,7,GroupGenericZombie,3,4,GroupGenericZombie,4,5,GroupGenericZombie,4,5,GroupGenericZombie,5,6,GroupGenericZombie,5,6,GroupGenericZombie,7,8,GroupGenericZombie,7,8,GroupGenericZombie,7,8,GroupGenericZombie,3,4,GroupGenericZombie,5,6,GroupGenericZombie,4,5,GroupGenericZombie,4,5,GroupGenericZombie,8,9,GroupSpecialInfected,5,6,GroupGenericZombie,2,3,GroupGenericZombie,8,9,GroupGenericZombie,6,7,zombieTomClarkFeral,1,2,zombieUtilityWorker,2,3,GroupGhostTown,1,2,GroupGenericZombie,4,5,animalZombieVultureRadiated,1,2,GroupGenericZombie,0,0,GroupNightClub,2,3,GroupGenericZombie,1,2,GroupGenericZombie,3,4,ZomBurnt,2,3,animalZombieVulture,5,6,animalZombieVulture,7,8,GroupGenericZombie,5,6" />
+  <property name="SleeperVolumeGameStageAdjust" value=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," />
+  <property name="SleeperIsLootVolume" value="False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False" />
+  <property name="SleeperIsBossVolume" value="False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,True,False,False,False,False,False,False,False,False,False,False,True,False,False,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False" />
+  <property name="SleeperVolumeGroupId" value="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+  <property name="SleeperVolumeFlags" value="0,0,2,0,0,0,0,1,0,4,4,0,0,0,0,0,4,0,0,4,0,0,0,0,0,0,0,0,4,0,4,0,0,0,0,0,0,0,0,3,0,1,1,4,0,0,0,0,4,1,4,0,0,0,0,4,4,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,3,0,0,0,0,4,0,0,0,0,0,0,0,1,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1" />
+  <property name="RotationToFaceNorth" value="0" />
+  <property name="ShowQuestClearCount" value="1" />
+  <property name="SleeperIsQuestExclude" value="False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False" />
+  <property name="Zoning" value="none" />
+  <property name="Tags" value="wilderness" />
+  <property name="PrefabSize" value="166, 48, 116" />
+  <property name="SleeperVolumeTriggeredBy" value=" # #23# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #38# # # # #28,34# # # #46#45#46# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #15# # # # # # # # # # # # # # # # # # # # # # #32#32# # #37# # # #41# # # # " />
+  <property name="ThemeTags" value="wildernesspoi" />
+  <property name="TriggerVolumeSize" value="12, 3, 8#3, 1, 2#3, 5, 3#2, 4, 5#7, 3, 26#39, 3, 13" />
+  <property name="TriggerVolumeStart" value="26, 22, 25#53, 24, 79#57, 20, 43#136, 20, 30#160, 20, 48#293, 16, 52" />
+  <property name="TriggerVolumeTriggers" value="35#38#42#44#47#58" />
+  <property name="SVS114" value="spawn zombieBiker 1^waitalive 0^spawn GroupZomSoldier 3^waitalive 1^spawn ZomFarCops 1" />
+  <property name="SVS47" value="trigger 42^spawn zombieSoldier 2^waitalive 0^spawnZombieSoldierferal 1^" />
+  <property name="SVS44" value="" />
+  <property class="Stats">
+    <property name="LightsVolume" value="184915.5" />
+    <property name="TotalVertices" value="13206715" />
+    <property name="TotalTriangles" value="4957727" />
+    <property class="BlockEntities">
+      <property name="Vertices" value="11161114" />
+      <property name="Triangles" value="3614566" />
+    </property>
+    <property class="ChunkMeshes0">
+      <property name="Vertices" value="1848317" />
+      <property name="Triangles" value="1169833" />
+    </property>
+    <property class="ChunkMeshes1">
+      <property name="Vertices" value="76928" />
+      <property name="Triangles" value="38464" />
+    </property>
+    <property class="ChunkMeshes2">
+      <property name="Vertices" value="7466" />
+      <property name="Triangles" value="4204" />
+    </property>
+    <property class="ChunkMeshes3">
+      <property name="Vertices" value="47088" />
+      <property name="Triangles" value="23544" />
+    </property>
+    <property class="ChunkMeshes4">
+      <property name="Vertices" value="0" />
+      <property name="Triangles" value="0" />
+    </property>
+    <property class="ChunkMeshes5">
+      <property name="Vertices" value="65802" />
+      <property name="Triangles" value="107116" />
+    </property>
+  </property>
+  <property class="IndexedBlockOffsets">
+    <property class="quest_wood_trees">
+      <property name="0" value="147, 25, 103" />
+    </property>
+    <property class="POILight">
+      <property name="0" value="163, 18, 75" />
+      <property name="1" value="165, 18, 78" />
+    </property>
+    <property class="challenge_mech_parts">
+      <property name="0" value="163, 16, 56" />
+    </property>
+    <property class="challenge_polymers">
+      <property name="0" value="165, 2, 55" />
+    </property>
+    <property class="TraderOnOff">
+      <property name="0" value="164, 17, 76" />
+      <property name="1" value="164, 26, 76" />
+      <property name="2" value="164, 17, 79" />
+    </property>
+    <property class="challenge_sinks">
+      <property name="0" value="165, 8, 58" />
+      <property name="1" value="165, 9, 58" />
+      <property name="2" value="165, 8, 59" />
+      <property name="3" value="165, 9, 59" />
+      <property name="4" value="163, 5, 63" />
+      <property name="5" value="163, 6, 63" />
+      <property name="6" value="163, 5, 69" />
+      <property name="7" value="163, 6, 69" />
+    </property>
+    <property class="challenge_gore">
+      <property name="0" value="59, 17, 81" />
+    </property>
+    <property class="challenge_pallet">
+      <property name="0" value="158, 20, 60" />
+      <property name="1" value="158, 21, 60" />
+    </property>
+    <property class="challenge_steel">
+      <property name="0" value="158, 26, 29" />
+      <property name="1" value="158, 26, 30" />
+      <property name="2" value="158, 26, 31" />
+    </property>
+    <property class="quest_feather">
+      <property name="0" value="163, 36, 29" />
+    </property>
+    <property class="challenge_cars">
+      <property name="0" value="153, 26, 67" />
+      <property name="1" value="156, 26, 67" />
+    </property>
+    <property class="challenge_leather">
+      <property name="0" value="165, 8, 50" />
+      <property name="1" value="165, 8, 51" />
+      <property name="2" value="165, 8, 52" />
+      <property name="3" value="165, 8, 53" />
+      <property name="4" value="165, 8, 54" />
+    </property>
+    <property class="FetchContainer">
+      <property name="0" value="96, 4, 67" />
+    </property>
+    <property class="challenge_elec_parts">
+      <property name="0" value="131, 9, 59" />
+      <property name="1" value="132, 9, 59" />
+      <property name="2" value="133, 9, 59" />
+      <property name="3" value="134, 9, 59" />
+      <property name="4" value="138, 9, 63" />
+      <property name="5" value="138, 9, 64" />
+      <property name="6" value="138, 9, 66" />
+    </property>
+  </property>
+</prefab>
