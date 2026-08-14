@@ -211,8 +211,8 @@
 
 			<reward type="Exp" value="2500"/>
 			<reward type="Item" id="questRewardGyrocopterPartsBundle" />
-			<reward type="SkillPoints" value="4" />
-			<reward type="Quest" id="quest_CarrierChallengeDestroyer">
+			<reward type="SkillPoints" value="4" >
+	<!--		<reward type="Quest" id="quest_CarrierChallengeDestroyer"> -->
 			</reward>
 		
 		</quest>

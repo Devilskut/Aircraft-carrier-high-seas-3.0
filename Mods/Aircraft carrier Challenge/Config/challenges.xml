@@ -41,11 +41,11 @@
 
 	<!-- Group 4: UH-60 (Craft and Place UH-60) -->
 	<challenge_group category="ACC High Seas" name="Gatherer2" title_key="challengeGroupGatherer2"
-	                 reward_text_key="challengeGroupGatherer2Reward" reward_event="challenge_reward_Gatherer2" link_challenges="true" hidden_by="Basics"/>
+	                 reward_text_key="challengeGroupGatherer2Reward" reward_event="challenge_reward_Gatherer2" link_challenges="true" hidden_by="Gatherer"/>
 	
 	<!-- Group 5: Escape - Reach White River -->
 	<challenge_group category="ACC High Seas" name="Escape" title_key="challengeGroupEscape"
-                     reward_text_key="challengeGroupEscapeReward" reward_event="challenge_complete_escape" link_challenges="true" hidden_by="Basics"/>
+                     reward_text_key="challengeGroupEscapeReward" reward_event="challenge_complete_escape" link_challenges="true" hidden_by="Gatherer2"/>
 
 	<!-- Group 6: Traders - Find Traders -->
 	<challenge_group category="ACC High Seas" name="Traders" title_key="challengeGroupTradersQuests"
@@ -90,7 +90,7 @@
 
 	<challenge name="killZombiesACC500" title_key="Kill 500 Zombies" icon="ui_game_symbol_challenge_adv_survival_kill_zombies" group="Kill"
 				   short_description_key="challengeKillZombiesACC500Short" description_key="challengeKillZombiesACC500Desc"
-				   reward_text_key="challenge_reward_5000xp" reward_event="challenge_reward_5000">
+				   reward_text_key="challenge_reward_5000xp" reward_event="challenge_reward_MGT3M60">
 		<objective type="KillByTag" entity_tags="zombie" target_name_key="xuiZombies" count="500"/>
 	</challenge>
 
@@ -103,7 +103,7 @@
 	<challenge name="killVulturesACC100" title_key="Kill 100 Vultures" icon="ui_game_symbol_zombie" group="Kill"
 		short_description_key="challengeKillVulturesShort" description_key="challengeKillVulturesDesc"
 		reward_text_key="challenge_reward_500xp" reward_event="challenge_reward_500">
-		<objective type="Kill" entity_names="animalZombieVulture,animalZombieVultureRadiated" count="50"/>
+		<objective type="Kill" entity_names="animalZombieVulture,animalZombieVultureRadiated,I Ripper" count="50"/>
 	</challenge>
 	
 	<!-- ========================================
