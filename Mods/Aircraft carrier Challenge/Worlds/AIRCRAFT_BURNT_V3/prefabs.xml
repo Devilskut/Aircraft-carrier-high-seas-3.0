@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<prefabs>
+  <decoration type="model" name="Aircraft_1" position="381,38,551" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="Aircraft_2" position="381,38,385" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="TheBridge80" position="455,18,459" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="TRADER_JEN_V3" position="421,29,433" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="ARMY_DEPOT_2" position="431,20,607" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="HUGH_GOT_IT_V3" position="436,27,697" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="ACCENDINGJOEL" position="-672,38,-281" rotation="0" y_is_groundlevel="true" />
+  <decoration type="model" name="Spicy Sea" position="356,36,385" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="Spicy Sea" position="497,36,385" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="Spicy Seas" position="356,36,360" rotation="2" y_is_groundlevel="true" />
+  <decoration type="model" name="Spicy Seas" position="497,36,590" rotation="3" y_is_groundlevel="true" />
+  <decoration type="model" name="Spicy Seas" position="356,36,590" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="Spicy Seas" position="356,36,756" rotation="2" y_is_groundlevel="true" />
+  <decoration type="model" name="Arleigh_Burke_Destroyer_Stern" position="360,38,-974" rotation="1" y_is_groundlevel="true" />
+  <decoration type="model" name="Arleigh_Burke_Destroyer_Bow" position="455,38,-974" rotation="1" y_is_groundlevel="true" />
+</prefabs>

@@ -5,7 +5,7 @@
   <property name="ExcludePOICulling" value="False" />
   <property name="DistantPOIYOffset" value="0" />
   <property name="AllowTopSoilDecorations" value="False" />
-  <property name="DifficultyTier" value="1" />
+  <property name="DifficultyTier" value="5" />
   <property name="ShowQuestClearCount" value="1" />
   <property name="TraderArea" value="False" />
   <property name="PrefabSize" value="188, 54, 39" />
@@ -14,16 +14,23 @@
   <property name="SleeperVolumeSize" value="17, 3, 15#20, 5, 15#12, 5, 17#9, 2, 14#31, 3, 11#31, 2, 9#13, 3, 15#15, 3, 24#43, 3, 13#42, 4, 10#15, 4, 25#18, 5, 25#15, 3, 23#23, 3, 26#19, 4, 22#14, 4, 11#15, 3, 15#15, 3, 15#8, 3, 19#18, 4, 21#28, 4, 33#24, 3, 22" />
   <property name="SleeperVolumeStart" value="36, 33, 11#35, 28, 10#41, 23, 10#45, 22, 9#28, 9, 8#27, 10, 20#33, 19, 11#18, 19, 6#21, 15, 17#21, 14, 7#55, 19, 7#71, 19, 7#113, 20, 7#89, 20, 6#128, 19, 8#140, 11, 7#93, 13, 11#76, 13, 9#47, 19, 8#147, 22, 8#157, 9, 2#132, 15, 7" />
   <property name="SleeperVolumeGroupId" value="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0" />
-  <property name="SleeperVolumeGroup" value="animalZombieVultureRadiated,5,6,GroupZomSoldier,8,9,GroupAbandonedHouse,5,6,GroupGenericZombie,5,6,GroupZomBadass,9,10,GroupSpecialInfected,9,10,GroupBikerBar,5,6,GroupLabWorker,8,9,ZomUtilityWorker,9,10,GroupAbandonedHouse,8,9,zombieJanitorFeral,5,6,zombieScreamer,4,5,zombieSpiderFeral,5,6,zombiePartyGirlFeral,2,3,zombieSoldierFeral,3,4,zombieInmateRadiated,3,4,zombieMutated,5,6,zombieSoldierRadiated,5,6,GroupHospital,5,6,zombieUtilityWorkerFeral,5,6,GroupGenericZombie,5,6,GroupSpecialInfected,8,9" />
+  <property name="SleeperVolumeGroup" value="GroupZomVulture,4,5,GroupZomSoldier,4,6,GroupNightClub,4,5,GroupZomSoldier,3,5,GroupZomBadassOnly,5,7,GroupSpecialInfected,5,7,GroupBikerBar,4,5,GroupLabWorker,4,6,ZomHazMatOnly,4,6,ZomHazMatOnly,4,6,GroupLabWorker,4,5,GroupSpecialInfected,3,4,GroupSpecialInfected,4,5,GroupNightClub,3,4,GroupZomSoldier,4,5,GroupZomBadassOnly,4,6,ZomHazMatOnly,4,5,GroupZomSoldier,4,5,ZomHazMatOnly,3,4,ZomHazMatOnly,4,5,GroupZomSoldier,0,0,GroupSpecialInfected,5,7" />
+  <property name="SleeperVolumeGameStageAdjust" value="200,200,150,150,250,250,150,150,200,200,150,250,200,150,200,300,200,200,150,250,300,300" />
   <property name="SleeperIsLootVolume" value="False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False" />
+  <property name="SleeperIsBossVolume" value="False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False,False,True,True" />
   <property name="SleeperIsQuestExclude" value="False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False" />
-  <property name="SleeperVolumeFlags" value="0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0" />
-  <property name="SleeperVolumeTriggeredBy" value=" # # # # # # # # # # # # # # # # # # # # # " />
+  <property name="SleeperVolumeFlags" value="0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0" />
+  <property name="SleeperVolumeTriggeredBy" value=" # # # # # # # # # # # # # # # # # # # #50# " />
+  <property name="TriggerVolumeSize" value="22, 6, 27" />
+  <property name="TriggerVolumeStart" value="159, 9, 5" />
+  <property name="TriggerVolumeTriggers" value="50" />
+  <property name="SVS20" value="sound horde_spawn_warning^sleep 1^spawn ZomHazMatOnly 4^waitalive 2^sound horde_spawn_warning^sleep 1^spawn GroupSpecialInfected 3^waitalive 1^sound screamer_alert^sleep 1^spawn GroupZomBadassOnly 4" />
   <property name="EditorGroups" value="any, Wilderness" />
   <property name="Tags" value="wilderness" />
   <property name="ThemeTags" value="wildernesspoi" />
-  <property name="QuestTags" value="clear, fetch" />
+  <property name="QuestTags" value="clear, fetch, restore_power" />
   <property name="YOffset" value="-9" />
+  <property name="AllowDecorations" value="True" />
   <property class="IndexedBlockOffsets">
     <property class="POILight">
       <property name="0" value="159, 25, 18" />
@@ -51,15 +58,15 @@
       <property name="2" value="154, 23, 13" />
       <property name="3" value="155, 24, 17" />
     </property>
+    <property class="Rally">
+      <property name="0" value="35, 19, 9" />
+    </property>
     <property class="challenge_polymers">
       <property name="0" value="150, 16, 14" />
     </property>
     <property class="FetchContainer">
       <property name="0" value="145, 12, 28" />
       <property name="1" value="146, 13, 28" />
-    </property>
-    <property class="Rally">
-      <property name="0" value="35, 19, 9" />
     </property>
     <property class="challenge_gore">
       <property name="0" value="48, 22, 19" />
@@ -79,8 +86,8 @@
   </property>
   <property class="Stats">
     <property name="LightsVolume" value="12985.25" />
-    <property name="TotalVertices" value="2151152" />
-    <property name="TotalTriangles" value="1040564" />
+    <property name="TotalVertices" value="2132784" />
+    <property name="TotalTriangles" value="1030862" />
     <property class="BlockEntities">
       <property name="Vertices" value="1299714" />
       <property name="Triangles" value="467971" />
@@ -90,8 +97,8 @@
       <property name="Triangles" value="389787" />
     </property>
     <property class="ChunkMeshes1">
-      <property name="Vertices" value="248576" />
-      <property name="Triangles" value="124288" />
+      <property name="Vertices" value="230656" />
+      <property name="Triangles" value="115328" />
     </property>
     <property class="ChunkMeshes2">
       <property name="Vertices" value="1424" />
@@ -106,8 +113,8 @@
       <property name="Triangles" value="0" />
     </property>
     <property class="ChunkMeshes5">
-      <property name="Vertices" value="35578" />
-      <property name="Triangles" value="57604" />
+      <property name="Vertices" value="35130" />
+      <property name="Triangles" value="56862" />
     </property>
   </property>
 </prefab>

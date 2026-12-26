@@ -15,6 +15,7 @@
   <property name="ThemeTags" value="trader, traderHugh, siteMilitary" />
   <property name="QuestTags" value="trader, clear, fetch, crafting, restore_power, infested" />
   <property name="Zoning" value="none" />
+  <property name="AllowDecorations" value="True" />
   <property class="IndexedBlockOffsets">
     <property class="challenge_elec_parts">
       <property name="0" value="1, 7, 1" />

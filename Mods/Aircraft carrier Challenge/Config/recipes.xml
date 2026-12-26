@@ -1,165 +1,234 @@
 <configs>
+	
   <append xpath="/recipes">
-    
-    <recipe name="resourceCoal" count="1" craft_area="campfire" craft_time="10" >
-      <ingredient name="resourceWood" count="1"/>
-    </recipe>
+	  <!-- ==================== CUSTOM FOOD & DRINK RECIPES ==================== -->
 
-    <recipe name="casinoCoin" count="1"  >
-      <ingredient name="oldCash" count="1"/>
-    </recipe>
-	  
-	 <recipe name="Mission_1_Army Depot" count="1" craft_time="10" >
-	  <ingredient name="casinoCoin" count="500" />
+	  <!-- Weak Coffee: Sea Water + Coffee Beans (Available immediately at Level 0 in Campfire) -->
+	  <recipe name="drinkJarWeakCoffee" count="1" craft_area="campfire" craft_time="15">
+		  <ingredient name="drinkJarRiverWater" count="1"/>
+		  <ingredient name="resourceCropCoffeeBeans" count="1"/>
+	  </recipe>
+
+	  <!-- Cucumber Water: Boiled Water + 2 Cucumbers (Backpack Food/Cooking dropdown, unlocks at craftingFood Lv 7) -->
+	  <recipe name="drinkJarCucumberWater" count="1" craft_time="15" tags="learnable">
+		  <ingredient name="drinkJarBoiledWater" count="1"/>
+		  <ingredient name="Cucumber" count="2"/>
+	  </recipe>
+
+	  <!-- Pickles: 2 Cucumbers + Sea Water + Salt (Backpack Food/Cooking dropdown, unlocks at craftingFood Lv 2) -->
+	  <recipe name="foodPickles" count="1" craft_time="18" tags="learnable">
+		  <ingredient name="Cucumber" count="2"/>
+		  <ingredient name="drinkJarRiverWater" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+	  </recipe>
+
+	  <!-- Salted Salmon: Canned Salmon + Salt (Campfire Food/Cooking dropdown, unlocks at craftingFood Lv 2) -->
+	  <recipe name="foodSaltedSalmon" count="1" craft_area="campfire" craft_time="8" tags="learnable">
+		  <ingredient name="foodCanSalmon" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+	  </recipe>
+
+	  <!-- Salted Bacon and Eggs: Bacon and Eggs + Salt (Campfire Food/Cooking dropdown, unlocks at craftingFood Lv 6) -->
+	  <recipe name="foodSaltedBaconAndEggs" count="1" craft_area="campfire" craft_time="20" tags="learnable">
+		  <ingredient name="foodBaconAndEggs" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+	  </recipe>
+
+	  <!-- Salted Steak and Eggs: Steak and Potato + Salt (Campfire Food/Cooking dropdown, unlocks at craftingFood Lv 14) -->
+	  <recipe name="foodSaltedSteakAndEggs" count="1" craft_area="campfire" craft_time="15" tags="learnable">
+		  <ingredient name="foodSteakAndPotato" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+	  </recipe>
+
+	  <!-- Tuna and Pickle Sandwich: Bread + Tuna + Pickles (Backpack Food/Cooking dropdown, unlocks at craftingFood Lv 8) -->
+	  <recipe name="foodTunaPickleSandwich" count="1" craft_time="8" tags="learnable">
+		  <ingredient name="foodCornBread" count="2"/>
+		  <ingredient name="foodCanTuna" count="1"/>
+		  <ingredient name="foodPickles" count="1"/>
+	  </recipe>
+
+	  <!-- Salted Tuna Stew: Canned Tuna + Potato + Corn + Salt + Water (Campfire Food/Cooking dropdown, unlocks at craftingFood Lv 14) -->
+	  <recipe name="foodSaltedTunaStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="25" tags="learnable">
+		  <ingredient name="foodCanTuna" count="1"/>
+		  <ingredient name="foodCropPotato" count="1"/>
+		  <ingredient name="foodCropCorn" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+		  <ingredient name="drinkJarBoiledWater" count="1"/>
+	  </recipe>
+
+	<recipe name="vehicleGyrocopterRepairKit" count="1">
+		<ingredient name="vehicleWheels" count="3"/>
+		<ingredient name="vehicleGyroCopterChassis" count="1"/>
+		<ingredient name="vehicleGyroCopterAccessories" count="1"/>
+		<ingredient name="smallEngine" count="1"/>
+		<ingredient name="carBattery" count="1"/>
 	</recipe>
 
-	<recipe name="Mission_2_Bridge supplies" count="1" craft_time="10" >
-	  <ingredient name="casinoCoin" count="1200" />
+	<recipe name="medicalFirstAidBandage2" count="1">
+		<ingredient name="resourceLeather" count="1"/>
+		<ingredient name="resourceCloth" count="5"/>
 	</recipe>
- 
+
 	<recipe name="ammoArrowStone" count="1">
-      <ingredient name="ammoCrossbowBoltStone" count="1"/>
-    </recipe>
-
-    <recipe name="ammoCrossbowBoltStone" count="1">
-      <ingredient name="ammoArrowStone" count="1"/>
-    </recipe>
-
-    <recipe name="ammoArrowIron" count="1">
-      <ingredient name="ammoCrossbowBoltIron" count="1"/>
-    </recipe>
-
-    <recipe name="ammoCrossbowBoltIron" count="1">
-      <ingredient name="ammoArrowIron" count="1"/>
-    </recipe>
-
-	<recipe name="ammoArrowSteelAP" count="1">
-	  <ingredient name="ammoCrossbowBoltSteelAP" count="1"/>
+		<ingredient name="ammoCrossbowBoltStone" count="1"/>
 	</recipe>
 
-	<recipe name="ammoCrossbowBoltSteelAP" count="1">
-	  <ingredient name="ammoArrowSteelAP" count="1"/>
-	</recipe>
-	
-	<recipe name="resourceBatteryAcid" count="1" craft_area="chemistryStation" craft_time="40" >
-      <ingredient name="carBattery" count="1"/>
-    </recipe>
-	
-	<recipe name="resourceAcid" count="1" craft_area="chemistryStation" craft_time="200" tags="perkGreaseMonkey,learnable,chemStationCrafting">
-      <ingredient name="drinkJarBoiledWater" count="3"/>
-	  <ingredient name="resourceCoal" count="75"/>
-	  <ingredient name="resourceScrapIron" count="25"/>
-	  <ingredient name="resourceScrapBrass" count="25"/>
-    </recipe>
-	
-	<recipe name="resourceAcid" count="1" craft_area="campfire" craft_tool="toolBeaker" craft_time="300" tags="perkGreaseMonkey,learnable">
-      <ingredient name="drinkJarBoiledWater" count="5"/>
-	  <ingredient name="resourceCoal" count="150"/>
-	  <ingredient name="resourceScrapIron" count="50"/>
-	  <ingredient name="resourceScrapBrass" count="50"/>
-    </recipe>
-	  
-    <recipe name="LumberJack" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="LumberJackDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-	<recipe name="Preacher" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="PreacherDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-	<recipe name="Rogue" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="RogueDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Athletic" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="AthleticDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Enforcer" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="EnforcerDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Farmer" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="FarmerDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Biker" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="BikerDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Scavenger" count="1" craft_time="1" is_trackable="false">
-	  <property name="DescriptionKey" value="ScavengerDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Ranger" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="RangerDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Commando" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="CommandoDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Assassin" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="AssassinDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Miner" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="MinerDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Nomad" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="NomadDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
-	
-    <recipe name="Nerd" count="1" craft_time="1" is_trackable="false">
-		<property name="DescriptionKey" value="NerdDesc"/>
-	  <ingredient name="Armor" count="1"/>
-    </recipe>
+		<recipe name="ammoCrossbowBoltStone" count="1">
+			<ingredient name="ammoArrowStone" count="1"/>
+		</recipe>
 
-	  <recipe name="Raider" count="1" craft_time="1" is_trackable="false">
-		  <property name="DescriptionKey" value="RaiderDesc"/>
-		  <ingredient name="Armor" count="1"/>
-	  </recipe>
-	  
-	  <recipe name="Perception" count="1" craft_time="1" is_trackable="false">
-		  <property name="DescriptionKey" value="PerceptionDesc"/>
-		  <ingredient name="Weapon" count="1"/>
+		<recipe name="ammoArrowIron" count="1">
+			<ingredient name="ammoCrossbowBoltIron" count="1"/>
+		</recipe>
+
+		<recipe name="ammoCrossbowBoltIron" count="1">
+			<ingredient name="ammoArrowIron" count="1"/>
+		</recipe>
+
+		<recipe name="ammoArrowSteelAP" count="1">
+			<ingredient name="ammoCrossbowBoltSteelAP" count="1"/>
+		</recipe>
+
+		<recipe name="ammoCrossbowBoltSteelAP" count="1">
+			<ingredient name="ammoArrowSteelAP" count="1"/>
+		</recipe>
+
+		<recipe name="resourceAcid" count="1" craft_area="chemistryStation" craft_time="200" tags="perkGreaseMonkey,learnable,chemStationCrafting">
+			<ingredient name="drinkJarBoiledWater" count="3"/>
+			<ingredient name="resourceCoal" count="75"/>
+			<ingredient name="resourceScrapIron" count="25"/>
+			<ingredient name="resourceScrapBrass" count="25"/>
+		</recipe>
+
+		<recipe name="resourceAcid" count="1" craft_area="campfire" craft_tool="toolBeaker" craft_time="300" tags="perkGreaseMonkey,learnable">
+			<ingredient name="drinkJarBoiledWater" count="5"/>
+			<ingredient name="resourceCoal" count="150"/>
+			<ingredient name="resourceScrapIron" count="50"/>
+			<ingredient name="resourceScrapBrass" count="50"/>
+		</recipe>
+
+		<recipe name="plantedCucumber_plant1" count="1">
+		<ingredient name="Cucumber" count="2" />
+		</recipe>
+
+		<recipe name="LumberJack" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="LumberJackDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Preacher" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="PreacherDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Rogue" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="RogueDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Athletic" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="AthleticDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Enforcer" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="EnforcerDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Farmer" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="FarmerDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Biker" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="BikerDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Scavenger" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="ScavengerDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Ranger" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="RangerDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Commando" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="CommandoDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Assassin" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="AssassinDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Miner" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="MinerDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Nomad" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="NomadDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Nerd" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="NerdDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+		<recipe name="Raider" count="1" craft_time="1" is_trackable="false">
+			<property name="DescriptionKey" value="RaiderDesc"/>
+			<ingredient name="Armor" count="1"/>
+		</recipe>
+
+	  <recipe name="AVIATION ORDNANCEMAN" count="1" craft_time="1" is_trackable="false">
+		  <ingredient name="ClassBag" count="1"/>
 	  </recipe>
 
-	  <recipe name="Strength" count="1" craft_time="1" is_trackable="false">
-		  <property name="DescriptionKey" value="StrengthDesc"/>
-		  <ingredient name="Weapon" count="1"/>
+	  <recipe name="FLIGHT DECK BOSS" count="1" craft_time="1" is_trackable="false">
+		  <ingredient name="ClassBag" count="1"/>
 	  </recipe>
 
-	  <recipe name="Fortitude" count="1" craft_time="1" is_trackable="false">
-		  <property name="DescriptionKey" value="FortitudeDesc"/>
-		  <ingredient name="Weapon" count="1"/>
+	  <recipe name="AIR WING RECON" count="1" craft_time="1" is_trackable="false">
+		  <ingredient name="ClassBag" count="1"/>
 	  </recipe>
 
-	  <recipe name="Agility" count="1" craft_time="1" is_trackable="false">
-		  <property name="DescriptionKey" value="AgilityDesc"/>
-		  <ingredient name="Weapon" count="1"/>
+	  <recipe name="CATAPULT SYSTEMS CHIEF" count="1" craft_time="1" is_trackable="false">
+		  <ingredient name="ClassBag" count="1"/>
 	  </recipe>
 
-	  <recipe name="Intellect" count="1" craft_time="1" is_trackable="false">
-		  <property name="DescriptionKey" value="IntellectDesc"/>
-		  <ingredient name="Weapon" count="1"/>
+	  <recipe name="HAZMAT DECK SURVIVOR" count="1" craft_time="1" is_trackable="false">
+		  <ingredient name="ClassBag" count="1"/>
 	  </recipe>
-  </append>
+		
+		<recipe name="resourceSalt" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="30">
+            <ingredient name="drinkJarRiverWater" count="1"/>
+        </recipe>	
+	</append>
+  <remove xpath="/recipes/recipe[@name='drinkJarBoiledWater' and ingredient[@name='drinkJarRiverWater']]"/>
 
+	<append xpath="/recipes/recipe[@name='foodGrilledMeat']">
+		<ingredient name="resourceSalt" count="1"/>
+	</append>
+
+	<append xpath="/recipes/recipe[@name='foodBoiledMeat']">
+		<ingredient name="resourceSalt" count="1"/>
+	</append>
+
+	<!-- Add 2 Salt to Meat Stew and Fish Tacos -->
+	<append xpath="/recipes/recipe[@name='foodMeatStew']">
+		<ingredient name="resourceSalt" count="2"/>
+	</append>
+
+	<append xpath="/recipes/recipe[@name='foodFishTacos']">
+		<ingredient name="resourceSalt" count="2"/>
+	</append>
+	
   <!-- reduce requirements for some scarce resources -->
   <set xpath="/recipes/recipe[@name='resourceGlue' and @craft_area='campfire']/ingredient[@name='resourceBone']/@count">4</set>
   <set xpath="/recipes/recipe[@name='resourceGlue' and @craft_area='chemistryStation']/ingredient[@name='resourceBone']/@count">2</set>
@@ -191,11 +260,19 @@
 
   <removeattribute xpath="/recipes/recipe[@name='plantedAloe1']/@tags" />
   <set xpath="/recipes/recipe[@name='plantedAloe1']/ingredient/@count">2</set>
-  
-  <!-- removes crafting of non-essential vehicles & parts -->
-  <!-- <remove xpath="//recipe[@name='vehicle4x4TruckAccessories']"/> 
-  <remove xpath="//recipe[@name='vehicle4x4TruckChassis']"/>
-  <remove xpath="//recipe[@name='vehicle4x4TruckPlaceable']"/> -->
+
+  <removeattribute xpath="/recipes/recipe[@name='plantedChrysanthemum1']/@tags" /> 
+  <set xpath="/recipes/recipe[@name='plantedChrysanthemum1']/ingredient/@count">2</set>
+
+  <removeattribute xpath="/recipes/recipe[@name='plantedGoldenrod1']/@tags" />
+  <set xpath="/recipes/recipe[@name='plantedGoldenrod1']/ingredient/@count">2</set>
+
+  <removeattribute xpath="/recipes/recipe[@name='plantedHop1']/@tags" />
+  <set xpath="/recipes/recipe[@name='plantedHop1']/ingredient/@count">2</set>
+
+  <set xpath="/recipes/recipe[starts-with(@name, 'mod')]/@craft_area">millingMachine</set>
+	
+  <remove xpath="//recipe[@name='vehicleGyrocopterPlaceable']" />
   <remove xpath="//recipe[@name='vehicleBicycleChassis']"/>
   <remove xpath="//recipe[@name='vehicleBicyclePlaceable']"/>
   <remove xpath="//recipe[@name='vehicleMinibikeChassis']"/>
@@ -205,6 +282,5 @@
   <remove xpath="//recipe[@name='vehicleMotorcycleHandlebars']"/>
   <remove xpath="//recipe[@name='vehicleMotorcyclePlaceable']"/>
   <remove xpath="//recipe[@name='bedrollBlockVariantHelper']"/>
-  <!-- <remove xpath="//recipe[@name='bed02']"/> -->
   <remove xpath="//recipe[@name='keystoneBlock']"/>
 </configs>

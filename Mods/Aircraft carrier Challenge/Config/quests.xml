@@ -94,7 +94,7 @@
 			<property name="description_key" value="quest_CarrierChallenge01_description"/>
 			<property name="icon" value="ui_game_symbol_quest"/>
 			<property name="category_key" value="quest"/>
-			<property name="difficulty_tier" value="2"/>
+			<property name="difficulty_tier" value="3"/>
 			<property name="offer_key" value="quest_CarrierChallenge01" />
 			<property name="login_rally_reset" value="true"/>
 			<property name="extra_tags" value="" param1="extra_tags"/>
@@ -211,8 +211,8 @@
 
 			<reward type="Exp" value="2500"/>
 			<reward type="Item" id="questRewardGyrocopterPartsBundle" />
-			<reward type="SkillPoints" value="4" >
-	<!--		<reward type="Quest" id="quest_CarrierChallengeDestroyer"> -->
+			<reward type="SkillPoints" value="4" />
+			<reward type="Quest" id="quest_CarrierChallengeDestroyer">
 			</reward>
 		
 		</quest>
@@ -241,7 +241,7 @@
 				<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
 					<property name="completion_distance" value="50" />
 					<property name="phase" value="1" />
-					<property name="PrefabName" value="Oil_Tanker" />
+					<property name="PrefabName" value="Arleigh_Burke_Destroyer_Stern" />
 					<property name="nav_object" value="quest" />
 				</objective>
 				<objective type="RallyPoint">
@@ -265,81 +265,134 @@
 					<property name="phase" value="4"/>	
 				</action>	
 				<reward type="Exp" value="500"/>
-				<reward type="Quest" id="quest_CarrierChallengeDestroyer2">
+				<reward type="Quest" id="quest_TraderChoice">
 				</reward>
-			</quest> 
-		
-	<quest id="quest_CarrierChallengeDestroyer2">
-		<property name="name_key" value="quest_CarrierChallengeDestroyer2"/>
-		<property name="subtitle_key" value="quest_CarrierChallengeDestroyer2"/>
-		<property name="description_key" value="quest_CarrierChallengeDestroyer2_description"/>
-		<property name="icon" value="ui_game_symbol_gyrocopter"/>
-		<property name="repeatable" value="false"/>
-		<property name="category_key" value="quest"/>
-		<property name="offer_key" value="quest_ChallengeDestroyer2_offer"/>
-		<property name="difficulty" value="medium"/>
-		<property name="extra_tags" value="infested" param1="extra_tags" />
-		<property name="shareable" value="true"/>
-		<property name="gamestage_mod" value=".6" param1="gamestage_mod" />
-		<property name="gamestage_bonus" value="30" param1="gamestage_bonus" />
+			</quest>
 
-		<action type="ShowMessageWindow">
-			<property name="title" value="[FFFF00]TRADER[-]"/>
-			<property name="message" value="tutorialTipQuest02"/>
-			<property name="delay" value="2"/>
-		</action>
-		<property name="login_rally_reset" value="true"/>
+		<quest id="quest_TraderChoice">
+			<property name="name_key" value="quest_TraderChoice"/>
+			<property name="subtitle_key" value="quest_TraderChoice_subtitle"/>
+			<property name="description_key" value="quest_TraderChoice_description"/>
+			<property name="icon" value="ui_game_symbol_map_trader"/>
+			<property name="repeatable" value="false"/>
+			<property name="category_key" value="quest"/>
+			<property name="offer_key" value="quest_TraderChoice_offer"/>
+			<property name="difficulty" value="easy"/>
+			<property name="shareable" value="true"/>
 
-		<action type="TrackQuest"/>
-		  
-		<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
-			<property name="completion_distance" value="50" />
-			<property name="phase" value="1" />
-			<property name="PrefabName" value="ACCENDINGJOEL" />
-			<property name="nav_object" value="quest" />
-		</objective>
-		
-		<objective type="RallyPoint">
-			<property name="phase" value="2"/>
-			<property name="nav_object" value="rally"/>
-			<property name="rally_marker_type" value="questRallyMarkerInfestation"/>
-		</objective>
-		
-		<action type="ShowMessageWindow">
-			<property name="phase" value="3"/>
-			<property name="title" value="Finale"/>
-			<property name="message" value="Jen says stay away from barrels they explode randomly."/>
-			<property name="delay" value="2"/>
-		</action>
-		
-		<objective type="ClearSleepers">
-			<property name="phase" value="3"/>
-			<property name="nav_object" value="sleeper_volume"/>
-		</objective>
+			<property name="completiontype" value="TurnIn"/>
+			<property name="completion_key" value="quest_TraderChoice_completion"/>
+			<property name="reward_choices_count" value="2"/>
 
-		<objective type="POIStayWithin">
-			<property name="phase" value="3"/>
-			<property name="radius" value="75"/>
-		</objective>
+			<action type="TrackQuest"/>
 
-		<action type="UnlockPOI" >
-			<property name="phase" value="4"/>
-		</action>
-		
-     <objective type="Goto" id="trader" value="1" phase="4">
-			<property name="biome_filter_type" value="any"/>
-			<property name="Zoning" value="any"/>
-			<property name="nav_object" value="go_to_trader"/>
-		</objective> 
+			<!-- Phase 1: Travel to ACCENDINGJOEL -->
+			<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
+				<property name="completion_distance" value="50"/>
+				<property name="phase" value="1"/>
+				<property name="PrefabName" value="ACCENDINGJOEL"/>
+				<property name="nav_object" value="quest"/>
+			</objective>
 
-		<objective type="InteractWithNPC">
-			<property name="phase" value="4" />
-			<property name="nav_object" value="return_to_trader" /> 
-		</objective> 
+			<!-- Phase 2: Talk to the Trader at ACCENDINGJOEL to choose your ending -->
+			<objective type="InteractWithNPC" phase="2">
+				<property name="phase" value="2"/>
+				<property name="nav_object" value="return_to_trader"/>
+			</objective>
 
-		<reward type="Exp" value="500"/>
-		<reward type="Quest" id="Completion"/>
+			<!-- Player picks one of these two paths in the reward window -->
+			<reward type="Item" id="ticketDefendJoel" value="1" ischosen="true"/>
+			<reward type="Item" id="ticketWalkAway" value="1" ischosen="true"/>
+
 		</quest>
+
+		<quest id="quest_DefendTrader">
+			<property name="name_key" value="quest_DefendTrader"/>
+			<property name="subtitle_key" value="quest_DefendTrader_subtitle"/>
+			<property name="description_key" value="quest_DefendTrader_description"/>
+			<property name="icon" value="ui_game_symbol_skull"/>
+			<property name="repeatable" value="false"/>
+			<property name="category_key" value="quest"/>
+			<property name="offer_key" value="quest_DefendTrader_offer"/>
+			<property name="difficulty" value="medium"/>
+			<property name="extra_tags" value="infested" param1="extra_tags" />
+			<property name="shareable" value="true"/>
+			<property name="gamestage_mod" value=".6" param1="gamestage_mod" />
+			<property name="gamestage_bonus" value="30" param1="gamestage_bonus" />
+
+			<property name="completiontype" value="TurnIn"/>
+			<property name="completion_key" value="quest_DefendTrader_completion"/>
+
+			<action type="ShowMessageWindow">
+				<property name="title" value="[FFFF00]TRADER[-]"/>
+				<property name="message" value="tutorialTipQuest02"/>
+				<property name="delay" value="2"/>
+			</action>
+			<property name="login_rally_reset" value="true"/>
+
+			<action type="TrackQuest"/>
+
+			<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
+				<property name="completion_distance" value="50" />
+				<property name="phase" value="1" />
+				<property name="PrefabName" value="ACCENDINGJOEL" />
+				<property name="nav_object" value="quest" />
+			</objective>
+
+			<objective type="RallyPoint">
+				<property name="phase" value="2"/>
+				<property name="nav_object" value="rally"/>
+				<property name="rally_marker_type" value="questRallyMarkerInfestation"/>
+			</objective>
+
+			<action type="ShowMessageWindow">
+				<property name="phase" value="3"/>
+				<property name="title" value="Finale"/>
+				<property name="message" value="Jen says stay away from barrels they explode randomly."/>
+				<property name="delay" value="2"/>
+			</action>
+
+			<objective type="ClearSleepers">
+				<property name="phase" value="3"/>
+				<property name="nav_object" value="sleeper_volume"/>
+			</objective>
+
+			<objective type="POIStayWithin">
+				<property name="phase" value="3"/>
+				<property name="radius" value="75"/>
+			</objective>
+
+			<action type="UnlockPOI" >
+				<property name="phase" value="4"/>
+			</action>
+
+			<objective type="InteractWithNPC">
+				<property name="phase" value="4" />
+				<property name="nav_object" value="return_to_trader" />
+			</objective>
+
+			<reward type="Exp" value="500"/>
+			<reward type="Quest" id="Completion"/>
+		</quest>
+
+		<quest id="quest_WalkAway">
+			<property name="group_name_key" value="quest_WalkAway"/>
+			<property name="name_key" value="quest_WalkAway"/>
+			<property name="subtitle_key" value="quest_WalkAway_subtitle"/>
+			<property name="description_key" value="quest_WalkAway_description"/>
+			<property name="offer_key" value="quest_WalkAway_offer"/>
+			<property name="icon" value="ui_game_symbol_map_trader"/>
+			<property name="category" value="Alternate Ending"/>
+			<property name="difficulty" value="easy"/>
+			<property name="shareable" value="false"/>
+
+			<action type="ShowMessageWindow">
+				<property name="title" value="Walked Away — Challenge Complete"/>
+				<property name="message" value="quest_WalkAway_ending_message"/>
+				<property name="delay" value="2"/>
+			</action>
+		</quest>
+
 
 		<quest id="Completion"> <!-- Challenge Completion -->
 
@@ -353,11 +406,10 @@
 			<property name="shareable" value="false"/>
 
 			<action type="ShowMessageWindow">
-				<property name="title" value="Congrats"/>
+				<property name="title" value="Defended Joel — Challenge Complete"/>
 				<property name="message" value="Congrats_message"/>
 				<property name="delay" value="2"/>
 			</action>
-
 		</quest>
 
 

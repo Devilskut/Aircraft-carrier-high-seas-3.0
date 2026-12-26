@@ -1,6 +1,10 @@
 <configs>
+	<!-- Update Male Player Starting Items -->
+	<set xpath="/entity_classes/entity_class[@name='playerMale']/property[@class='ItemsOnEnterGame']/property[@name='GameModeSurvival']/@value">foodCanSalmon</set>
+	<set xpath="/entity_classes/entity_class[@name='playerMale']/property[@class='ItemsOnEnterGame']/property[@name='GameModeSurvivalSP']/@value">foodCanSalmon</set>
+	<set xpath="/entity_classes/entity_class[@name='playerMale']/property[@class='ItemsOnEnterGame']/property[@name='GameModeSurvivalMP']/@value">foodCanSalmon</set>
 
-<!-- ZOMBIE_ARLENE ex. Regular, Feral, Radiated !-->
+	<!-- ZOMBIE_ARLENE ex. Regular, Feral, Radiated !-->
 	<append xpath="/entity_classes/entity_class[@name='zombieArlene']">
 		<property name="LootDropProb" value="1"/>
 		<property name="LootDropEntityClass" value="Duffle Bag"/>			    
@@ -385,7 +389,7 @@
 	</append>
 	
 <!-- ZOMBIE_FAT_COP ex. Regular, Feral, Radiated !-->
-	<append xpath="/entity_classes/entity_class[@name='zombieFatCop']">groupFatCopLoot
+	<append xpath="/entity_classes/entity_class[@name='zombieFatCop']">
 		<property name="LootDropProb" value="1"/>
 	    <property name="LootDropEntityClass" value="Cop Bag"/>
     </append>
@@ -763,6 +767,95 @@
 			<property name="Faction" value="none"/>
 		</entity_class>
 		
+		<entity_class name="zombieKamikazeBurnt" extends="zombieBurnt">
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,zombie,walker,feral"/>
+			<property name="WalkType" value="7"/>
+			<property name="Mass" value="50"/>
+			<property name="SoundRandom" value="zombieburntroam"/>
+			<property name="SoundAlert" value="zombieburntalert"/>
+			<property name="SoundAttack" value="zombieburntattack"/>
+			<property name="SoundHurt" value="zombieburntpain"/>
+			<property name="SoundDeath" value="zombieburntdeath"/>
+			<property name="SoundSense" value="zombieburntsense"/>
+			<property name="SoundFootstepModifier" value="zombieburntfootstep"/>
+			<property name="PainResistPerHit" value="1"/>
+			<!--	<property name="LootDropEntityClass" value="Bio Bag"/>
+			<property name="LootDropProb" value="0.15"/> -->
+			<!-- Dismemberment -->
+			<property name ="DismemberTag_L_HeadGore" value="Burnt/Blade/Head;Burnt/Blunt/Head" data="type=blade+target=neck+atp=true+detach=true;type=blunt+target=neck+atp=true"/>
+			<property name ="DismemberTag_L_LeftLowerArmGore" value="Burnt/Blade/LeftLowerArm" data="type=blade+target=leftforearmroll+atp=true+detach=true+mask=true"/>
+			<property name ="DismemberTag_L_LeftUpperArmGore" value="Burnt/Blade/LeftUpperArm" data="type=blade+target=leftarmroll+atp=true+detach=true+mask=true"/>
+			<property name ="DismemberTag_L_LeftUpperLegGore" value="Burnt/Blade/LeftUpperLeg" data="type=blade+target=leftupleg+detach=true+mask=true"/>
+			<property name ="DismemberTag_L_RightLowerArmGore" value="Burnt/Blade/RightLowerArm" data="type=blade+target=rightforearmroll+atp=true+detach=true+mask=true"/>
+			<property name ="DismemberTag_L_RightUpperArmGore" value="Burnt/Blade/RightUpperArm" data="type=blade+target=rightarmroll+atp=true+detach=true+mask=true"/>
+			<property name ="DismemberTag_L_RightUpperLegGore" value="Burnt/Blade/RightUpperLeg" data="type=blade+target=rightupleg+detach=true+mask=true"/>
+			<property name ="DismemberTag_L_LeftLowerLegGore" value="linked" data="DismemberTag_L_LeftUpperLegGore"/>
+			<property name ="DismemberTag_L_RightLowerLegGore" value="linked" data="DismemberTag_L_RightUpperLegGore"/>
+
+			<!-- Gameplay zombieBurnt -->
+			<property name="MoveSpeedAggro" value="0.3, 1.35"/>
+			<!-- slim, regular -->
+			<property name="HandItem" value="meleeHandZombieBurning"/>
+			<property name="HandItemCrawler" value="meleeHandZombieBurningCrawler"/>
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="500"/>
+				<triggered_effect trigger="onSelfFirstSpawn" action="AddBuff" target="self" buff="Kamikaze_Zombie"/>
+			</effect_group>
+		</entity_class>
+
+		<entity_class name="zombieKamikazeBurntFeral" extends="zombieBurntFeral">
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,zombie,walker,feral"/>
+			<property name="SoundSpawn" value="Ambient_Loops/a_fire_embersmoke_sm_lp"/>
+			<!--		<property name="LootDropEntityClass" value="Bio Bag"/>
+			<property name="LootDropProb" value="0.15"/> -->
+			<!-- Gameplay zombieBurntFeral -->
+			<property name="DismemberMultiplierHead" value=".7"/>
+			<property name="DismemberMultiplierArms" value=".7"/>
+			<property name="DismemberMultiplierLegs" value=".7"/>
+			<!-- Feral -->
+			<property name="PainResistPerHit" value=".7"/>
+			<!-- Feral -->
+			<property name="MoveSpeedAggro" value="0.6, 1.45"/>
+			<!-- slim, feral -->
+			<property name="JumpMaxDistance" value="4.6, 5"/>
+			<property name="HandItem" value="meleeHandZombieBurningFeral"/>
+			<property name="ExperienceGain" value="750"/>
+			<!-- XP grunt feral -->
+			<property name="LootDropProb" value="0.00"/>
+			<!-- Feral -->
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="400"/>
+				<triggered_effect trigger="onSelfFirstSpawn" action="AddBuff" target="self" buff="Kamikaze_FeralZombie"/>
+			</effect_group>
+		</entity_class>
+
+		<entity_class name="zombieKamikazeBurntRadiated" extends="zombieBurntRadiated">
+			<property name="UserSpawnType" value="Menu"/>
+			<property name="Tags" value="entity,zombie,walker,feral,radiated"/>
+			<!--<property name="ParticleOnSpawn" value="@:ParticleEffects/RadiatedParticlesOnMesh.prefab" param1="SetShapeToMesh0"/>-->
+			<!--	<property name="LootDropEntityClass" value="Bio Bag"/>
+			<property name="LootDropProb" value="0.15"/> -->
+			<!-- Gameplay zombieBurntRadiated -->
+			<property name="DismemberMultiplierHead" value=".4"/>
+			<property name="DismemberMultiplierArms" value=".4"/>
+			<property name="DismemberMultiplierLegs" value=".4"/>
+			<!-- Radiated -->
+			<property name="PainResistPerHit" value=".9"/>
+			<!-- Radiated -->
+			<property name="ExperienceGain" value="1200"/>
+			<!-- XP grunt radiated -->
+
+			<effect_group name="Base Effects">
+				<passive_effect name="HealthMax" operation="base_set" value="700"/>
+				<triggered_effect trigger="onSelfFirstSpawn" action="AddBuff" target="self" buff="Kamikaze_RadiatedZombie"/>
+				<triggered_effect trigger="onOtherDamagedSelf" action="ModifyCVar" target="self" cvar="RadiatedRegenAmount" operation="set" value="100"/>
+				<triggered_effect trigger="onOtherDamagedSelf" action="AddBuff" target="self" buff="buffRadiatedRegen"/>
+			</effect_group>
+		</entity_class>
+		
 		<entity_class name="animalDireWolf" extends="animalWolf">
 			<property name="UserSpawnType" value="Menu"/>
 			<property name="EntityFlags" value="animal,zombie"/>
@@ -959,356 +1052,6 @@
 			<property name="NavObject" value="twitch_spawn,twitch_spawn_other,animaltracking_chicken"/>
 		</entity_class>
 		
-	<!-- Navy Zombies by Shrader -->
-		
-		<entity_class name="zombieNavyCaptain" extends="zombieTemplateMale">
-			<property name="UserSpawnType" value="Menu"/>
-			<property name="Tags" value="entity,zombie,walker,allbiome"/>
-			<property name="Censor" value="1,2"/>
-			<property name="SoundAlert" value="zombiemalealert"/>
-			<property name="SoundSense" value="zombiemalesense"/>
-			<property name="SoundHurt" value="zombiemalepain"/>
-			<property name="SoundDeath" value="zombiemaledeath"/>
-			<property name="SoundAttack" value="zombiemaleattack"/>
-			<property name="SoundSleeperSense" value="sleepersense"/>
-			<property name="SoundSleeperBackToSleep" value="sleeperbacktosleep"/>
-			<property name="Mesh" value="#@modfolder:Resources/DevilsCustomZeds.unity3d?NavyCaptain" />
-			<property name="SoundStepType" value="barehvystep"/>
-			<property name="ModelType" value="Standard"/>
-			<property name="WalkType" value="2"/>
-			<property name="Mass" value="200"/>
-			<property name="ExperienceGain" value="650"/>
-			<property name="DeadBodyHitPoints" value="1000"/>
-			<property name="PhysicsBody" value="ZombieCustom002"/>
-			<property name="RootMotion" value="true"/>
-			<property name="HasDeathAnim" value="false"/>
-			<property name="HasRagdoll" value="true"/>
-			<property name="DanceType" value="1" />
-			<property name="PainResistPerHit" value="100"/>
-			<property name="Dismemberment" value="true"/>
-
-			<!-- Dismemberment -->
-			<property name ="DismemberTag_L_HeadGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerLegGore" value=""/>
-
-			<!-- Zombie scale -->
-			<property name="SizeScale" value="1"/>
-
-			<!-- Zombie Loot -->
-			<property name="LootDropProb" value="1"/>
-			<property name="LootDropEntityClass" value="Biker Bag"/>
-
-			<!-- Zombie HP scale -->
-			<property name="MoveSpeedAggro" value="0.2, 1.2"/>
-			<property name="JumpMaxDistance" value=".8, 1.1"/>
-			<property name="HandItem" value="meleeHandZombieStrong"/>
-			<property name="ExperienceGain" value="^xpStrong01"/>
-			<!-- Zombie HP scale -->
-			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="^healthStrong"/>
-			</effect_group>
-		</entity_class>
-
-		<entity_class name="zombieNavyFeralCaptain" extends="zombieTemplateMale">
-			<property name="UserSpawnType" value="Menu"/>
-			<property name="Tags" value="entity,zombie,walker,allbiome,feral"/>
-			<property name="Censor" value="1,2"/>
-			<property name="SoundAlert" value="zombiemalealert"/>
-			<property name="SoundSense" value="zombiemalesense"/>
-			<property name="SoundHurt" value="zombiemalepain"/>
-			<property name="SoundDeath" value="zombiemaledeath"/>
-			<property name="SoundAttack" value="zombiemaleattack"/>
-			<property name="SoundSleeperSense" value="sleepersense"/>
-			<property name="SoundSleeperBackToSleep" value="sleeperbacktosleep"/>
-			<property name="Mesh" value="#@modfolder:Resources/DevilsCustomZeds.unity3d?NavyFeralCaptain" />
-			<property name="SoundStepType" value="barehvystep"/>
-			<property name="ModelType" value="Standard"/>
-			<property name="WalkType" value="2"/>
-			<property name="Mass" value="200"/>
-			<property name="ExperienceGain" value="2735"/>
-			<property name="DeadBodyHitPoints" value="1000"/>
-			<property name="PhysicsBody" value="ZombieCustom002"/>
-			<property name="RootMotion" value="true"/>
-			<property name="HasDeathAnim" value="false"/>
-			<property name="HasRagdoll" value="true"/>
-			<property name="DanceType" value="1" />
-			<property name="PainResistPerHit" value="100"/>
-			<property name="Dismemberment" value="true"/>
-
-			<!-- Dismemberment -->
-			<property name ="DismemberTag_L_HeadGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerLegGore" value=""/>
-			<!-- Zombie scale -->
-			<property name="SizeScale" value="1"/>
-			<!-- Zombie Loot -->
-			<property name="LootDropProb" value="1"/>
-			<property name="LootDropEntityClass" value="Biker Bag"/>
-			
-			<property name="DismemberMultiplierHead" value=".7"/>
-			<property name="DismemberMultiplierArms" value=".7"/>
-			<property name="DismemberMultiplierLegs" value=".7"/>
-			<!-- Feral -->
-			<property name="PainResistPerHit" value=".7"/>
-			<!-- Feral -->
-			<property name="MoveSpeedAggro" value="0.45, 1.3"/>
-			<!-- Strong Feral -->
-			<property name="JumpMaxDistance" value="1.8, 2.5"/>
-			<property name="HandItem" value="meleeHandZombieStrongFeral"/>
-			<property name="ExperienceGain" value="^xpStrongFeral00"/>
-			<!-- Feral Zombie HP scale -->
-			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="^healthStrongFeral"/>
-			</effect_group>
-		</entity_class>
-
-		<entity_class name="zombieNavyRadiatedCaptain" extends="zombieTemplateMale">
-			<property name="UserSpawnType" value="Menu"/>
-			<property name="Tags" value="entity,zombie,walker,allbiome,feral,radiated"/>
-			<property name="Censor" value="1,2"/>
-			<property name="SoundAlert" value="zombiemalealert"/>
-			<property name="SoundSense" value="zombiemalesense"/>
-			<property name="SoundHurt" value="zombiemalepain"/>
-			<property name="SoundDeath" value="zombiemaledeath"/>
-			<property name="SoundAttack" value="zombiemaleattack"/>
-			<property name="SoundSleeperSense" value="sleepersense"/>
-			<property name="SoundSleeperBackToSleep" value="sleeperbacktosleep"/>
-			<property name="Mesh" value="#@modfolder:Resources/DevilsCustomZeds.unity3d?NavyRadiatedCaptain" />
-			<property name="SoundStepType" value="barehvystep"/>
-			<property name="ModelType" value="Standard"/>
-			<property name="WalkType" value="2"/>
-			<property name="Mass" value="200"/>
-			<property name="ExperienceGain" value="2735"/>
-			<property name="DeadBodyHitPoints" value="1000"/>
-			<property name="PhysicsBody" value="ZombieCustom002"/>
-			<property name="RootMotion" value="true"/>
-			<property name="HasDeathAnim" value="false"/>
-			<property name="HasRagdoll" value="true"/>
-			<property name="DanceType" value="1" />
-			<property name="PainResistPerHit" value="100"/>
-			<property name="Dismemberment" value="true"/>
-
-			<!-- Dismemberment -->
-			<property name ="DismemberTag_L_HeadGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerLegGore" value=""/>
-			<!-- Zombie Loot -->
-			<property name="LootDropProb" value="1"/>
-			<property name="LootDropEntityClass" value="Biker Bag"/>
-
-			<property name="SizeScale" value="1"/>
-			
-			<property name="DismemberMultiplierHead" value=".4"/>
-			<property name="DismemberMultiplierArms" value=".4"/>
-			<property name="DismemberMultiplierLegs" value=".4"/>
-			<!-- Radiated -->
-			<property name="PainResistPerHit" value=".9"/>
-			<property name="MoveSpeedAggro" value="0.45, 1.3"/>
-			<property name="JumpMaxDistance" value="1.8, 2.5"/>
-			<property name="HandItem" value="meleeHandZombieCopFeral"/>
-			<!-- Radiated -->
-			<property name="ExperienceGain" value="^xpStrongRadiated01"/>
-
-			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="^healthStrongRadiated"/>
-				<triggered_effect trigger="onOtherDamagedSelf" action="ModifyCVar" target="self" cvar="RadiatedRegenAmount" operation="set" value="4"/>
-				<triggered_effect trigger="onOtherDamagedSelf" action="AddBuff" target="self" buff="buffRadiatedRegen"/>
-			</effect_group>
-		</entity_class>
-
-		<entity_class name="zombieNavySeaman" extends="zombieTemplateMale">
-			<property name="UserSpawnType" value="Menu"/>
-			<property name="Tags" value="entity,zombie,walker,allbiome"/>
-			<property name="Censor" value="1,2"/>
-			<property name="SoundAlert" value="zombiemalealert"/>
-			<property name="SoundSense" value="zombiemalesense"/>
-			<property name="SoundHurt" value="zombiemalepain"/>
-			<property name="SoundDeath" value="zombiemaledeath"/>
-			<property name="SoundAttack" value="zombiemaleattack"/>
-			<property name="SoundSleeperSense" value="sleepersense"/>
-			<property name="SoundSleeperBackToSleep" value="sleeperbacktosleep"/>
-			<property name="Mesh" value="#@modfolder:Resources/DevilsCustomZeds.unity3d?NavySeaman" />
-			<property name="SoundStepType" value="barehvystep"/>
-			<property name="ModelType" value="Standard"/>
-			<property name="WalkType" value="2"/>
-			<property name="Mass" value="200"/>
-			<property name="ExperienceGain" value="500"/>
-			<property name="DeadBodyHitPoints" value="1000"/>
-			<property name="PhysicsBody" value="ZombieCustom002"/>
-			<property name="RootMotion" value="true"/>
-			<property name="HasDeathAnim" value="false"/>
-			<property name="HasRagdoll" value="true"/>
-			<property name="HandItem" value="meleeHandZombie01"/>
-			<property name="DanceType" value="1" />
-			<property name="PainResistPerHit" value="100"/>
-			<property name="Dismemberment" value="true"/>
-
-			<!-- Dismemberment -->
-			<property name ="DismemberTag_L_HeadGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerLegGore" value=""/>
-
-			<!-- Gameplay -->
-			<property name="MoveSpeed" value="0.06"/>
-			<property name="MoveSpeedAggro" value=".5, 1.35"/>
-
-			<!-- Zombie scale -->
-			<property name="SizeScale" value="1"/>
-
-			<!-- Zombie Loot -->
-			<property name="LootDropProb" value="1"/>
-			<property name="LootDropEntityClass" value="Utility Bag"/>
-
-			<!-- Zombie HP scale -->
-			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="^healthNormal"/>
-			</effect_group>
-		</entity_class>
-		
-		<entity_class name="zombieNavyFeralSeaman" extends="zombieTemplateMale">
-			<property name="UserSpawnType" value="Menu"/>
-			<property name="Tags" value="entity,zombie,walker,allbiome,feral"/>
-			<property name="Censor" value="1,2"/>
-			<property name="SoundAlert" value="zombiemalealert"/>
-			<property name="SoundSense" value="zombiemalesense"/>
-			<property name="SoundHurt" value="zombiemalepain"/>
-			<property name="SoundDeath" value="zombiemaledeath"/>
-			<property name="SoundAttack" value="zombiemaleattack"/>
-			<property name="SoundSleeperSense" value="sleepersense"/>
-			<property name="SoundSleeperBackToSleep" value="sleeperbacktosleep"/>
-			<property name="Mesh" value="#@modfolder:Resources/DevilsCustomZeds.unity3d?NavyFeralSeaman" />
-			<property name="SoundStepType" value="barehvystep"/>
-			<property name="ModelType" value="Standard"/>
-			<property name="WalkType" value="2"/>
-			<property name="Mass" value="200"/>
-			<property name="ExperienceGain" value="2735"/>
-			<property name="DeadBodyHitPoints" value="1000"/>
-			<property name="PhysicsBody" value="ZombieCustom002"/>
-			<property name="RootMotion" value="true"/>
-			<property name="HasDeathAnim" value="false"/>
-			<property name="HasRagdoll" value="true"/>
-			<property name="DanceType" value="1" />
-			<property name="PainResistPerHit" value="100"/>
-			<property name="Dismemberment" value="true"/>
-
-			<!-- Dismemberment -->
-			<property name ="DismemberTag_L_HeadGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerLegGore" value=""/>
-
-			<property name="SizeScale" value="1"/>
-
-			<!-- Zombie Loot -->
-			<property name="LootDropProb" value="1"/>
-			<property name="LootDropEntityClass" value="Utility Bag"/>
-
-			<!-- Gameplay zombieNavyFeralSeaman-->
-			<property name="DismemberMultiplierHead" value=".7"/>
-			<property name="DismemberMultiplierArms" value=".7"/>
-			<property name="DismemberMultiplierLegs" value=".7"/>
-			<!-- Feral -->
-			<property name="PainResistPerHit" value=".7"/>
-			<!-- Feral -->
-			<property name="MoveSpeedAggro" value=".5, 1.35"/>
-			<property name="HandItem" value="meleeHandZombieFeral"/>
-			<property name="ExperienceGain" value="^xpNormalFeral01"/>
-			<!-- Feral -->
-			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="^healthNormalFeral"/>
-			</effect_group>	
-		</entity_class>
-
-		<entity_class name="zombieNavyRadiatedSeaman" extends="zombieTemplateMale">
-			<property name="UserSpawnType" value="Menu"/>
-			<property name="Tags" value="entity,zombie,walker,allbiome,feral,radiated"/>
-			<property name="Censor" value="1,2"/>
-			<property name="SoundAlert" value="zombiemalealert"/>
-			<property name="SoundSense" value="zombiemalesense"/>
-			<property name="SoundHurt" value="zombiemalepain"/>
-			<property name="SoundDeath" value="zombiemaledeath"/>
-			<property name="SoundAttack" value="zombiemaleattack"/>
-			<property name="SoundSleeperSense" value="sleepersense"/>
-			<property name="SoundSleeperBackToSleep" value="sleeperbacktosleep"/>
-			<property name="Mesh" value="#@modfolder:Resources/DevilsCustomZeds.unity3d?NavyRadiatedlSeaman" />
-			<property name="SoundStepType" value="barehvystep"/>
-			<property name="ModelType" value="Standard"/>
-			<property name="WalkType" value="2"/>
-			<property name="Mass" value="200"/>
-			<property name="ExperienceGain" value="2735"/>
-			<property name="DeadBodyHitPoints" value="1000"/>
-			<property name="PhysicsBody" value="ZombieCustom002"/>
-			<property name="RootMotion" value="true"/>
-			<property name="HasDeathAnim" value="false"/>
-			<property name="HasRagdoll" value="true"/>
-			<property name="DanceType" value="1" />
-			<property name="PainResistPerHit" value="100"/>
-			<property name="Dismemberment" value="true"/>
-
-			<!-- Dismemberment -->
-			<property name ="DismemberTag_L_HeadGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_LeftUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperArmGore" value=""/>
-			<property name ="DismemberTag_L_RightUpperLegGore" value=""/>
-			<property name ="DismemberTag_L_LeftLowerLegGore" value=""/>
-			<property name ="DismemberTag_L_RightLowerLegGore" value=""/>
-
-			<!-- Zombie Loot -->
-			<property name="LootDropProb" value="1"/>
-			<property name="LootDropEntityClass" value="Utility Bag"/>
-			<!-- Zombie HP scale -->
-			<property name="SizeScale" value="1"/>
-			
-			<property name="MoveSpeedAggro" value=".5, 1.35"/>
-			<property name="DismemberMultiplierHead" value=".4"/>
-			<property name="DismemberMultiplierArms" value=".4"/>
-			<property name="DismemberMultiplierLegs" value=".4"/>
-			<!-- Radiated -->
-			<property name="PainResistPerHit" value=".9"/>
-			<!-- Radiated -->
-			<property name="HandItem" value="meleeHandZombieFeral"/>
-			<property name="ExperienceGain" value="^xpStrongRadiated01"/>
-			
-			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="^healthStrongRadiated"/>
-				<triggered_effect trigger="onOtherDamagedSelf" action="ModifyCVar" target="self" cvar="RadiatedRegenAmount" operation="set" value="9"/>
-				<triggered_effect trigger="onOtherDamagedSelf" action="AddBuff" target="self" buff="buffRadiatedRegen"/>
-			</effect_group>
-		</entity_class>
-		
 		<!-- *** ZOMBIE_VULTURE -->
 		<entity_class name="I Ripper" extends="animalTemplateHostile">
 			<property name="Class" value="EntityVulture"/>
@@ -1491,11 +1234,7 @@
 			<!-- Feral -->
 
 			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="50"/>
-			</effect_group>
-
-			<effect_group name="Base Effects">
-				<passive_effect name="HealthMax" operation="base_set" value="50"/>
+				<passive_effect name="HealthMax" operation="base_set" value="100"/>
 				<triggered_effect trigger="onSelfFirstSpawn" target="self" action="AddBuff" buff="DK_BOMB"/>
 			</effect_group>
 		</entity_class>

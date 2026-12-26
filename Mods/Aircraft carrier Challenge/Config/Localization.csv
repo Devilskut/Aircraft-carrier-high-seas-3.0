@@ -1,566 +1,629 @@
 Key,English
 
-goGameWorld,[FF4F00]Select 'Aircraft  (biome)'[-]
-goLootRespawnDays,Loot Respawn-[FF4F00]Select 7 Days '[-]
-goAirDropFrequency,Air Drops. Set to [ffd700]DISABLED[-].
-
-noteDuke01,"Note from Devilskut"
-
-noteDuke01Desc,"Congratulations! You've unlocked poor life choices. \nThe ship's still afloat. Your odds aren't. Keep going. I could use the entertainment.\nSee you soon,\nDevilskut \n\n Warning: Complaints must be submitted after surviving."
-
+# ============================================================
+# 1. POIS & WORLD LOCATIONS
+# ============================================================
 ACCENDINGJOEL,Trader Shadow Floodlight
 Aircraft_1,USS Sao Paulo CV 80
 Aircraft_2,USS Sao Paulo CV 80
 ARMY_DEPOT_2,Army Depot
 TheBridge80,Bridge
 Trader_Jen_2,Trader Dawnrox
-UUSS_Arleigh_Burke_Destroyer_02,USS Arleigh Burke DDG 51
-oil_tanker, Oil Tanker
+Arleigh_Burke_Destroyer_Bow,USS Arleigh Burke DDG 51
+Arleigh_Burke_Destroyer_Stern,USS Arleigh Burke DDG 51
+oil_tanker,Oil Tanker
 
+# ============================================================
+# 2. ITEMS - WEAPONS, AMMO & TOOLS (items.xml)
+# ============================================================
+gunT4Minigun,Minigun
+MinigunDesc,"Very beefy and heavy gun ""You will be slowed"""
+gunExplosivesT3RG4Launcher,RG40 Grenade Launcher
+RG40LauncherDesc," Stand back not for CQC "
+gunT4Flamethrower,Flamethrower
+gunT4FlamethrowerDesc," Nothing smells better than BarBQ zombie "
+ammoGrenade40mmFrag,40mm Frag
+ammoGrenade40mmFragDesc,"Main Ammo for the RG40 Grenade Launcher "
+ammoGrenade40mmFragAP,40mm Frag
+ammoGrenade40mmFragAPDesc,"Ammo for the RG40 Grenade Launcher "
+meleeWpnBladeT1HuntingKnife,Prison shank
+meleeWpnBladeT3Machete,Devils' Blade
+gunBowT0PrimitiveBow,Techie's Silent Sentinel
+meleeToolCommandoBreacher,Commando Breacher
+meleeToolCommandoBreacherDesc,"A single-use heavy breaching tool engineered to shatter locked bulkheads and reinforced doors in a single strike."
+RestoringToolsDesc,"A specialized field repair kit for patching rotors, airframe plating, and avionics on the UH-60."
+
+# ============================================================
+# 3. ITEMS - FOOD, DRINKS, CROPS & RESOURCES (items.xml)
+# ============================================================
+drinkJarRiverWater,Sea Water
+drinkJarRiverWaterDesc,Unfiltered sea water collected from open water sources. Boil it down in a campfire with a cooking pot to harvest salt.
+resourceSalt,Salt
+resourceSaltDesc,"Coarse mineral salt harvested from evaporated sea water. Used to season cooked meals and preserve rations in the wasteland."
+foodSaltedSalmon,Salt-Cured Salmon
+foodSaltedSalmonDesc,"Canned salmon cured in coarse sea salt over a campfire. Boosts calorie density at the cost of a little extra thirst."
+foodSaltedTunaStew,Salted Tuna Sea Stew
+foodSaltedTunaStewDesc,"A hearty naval broth simmered with tuna, potatoes, boiled water, and sea salt. Restores significant hunger, health, and hydration."
+foodSaltedBaconAndEggs,Salted Bacon & Eggs
+foodSaltedBaconAndEggsDesc,"Thick-cut meat and eggs fried in a skillet and seasoned with coarse sea salt. Restores more hunger and health than plain bacon and eggs."
+foodSaltedSteakAndEggs,Salted Steak & Eggs
+foodSaltedSteakAndEggsDesc,"A heavy-duty wasteland skillet meal of seared meat, three eggs, animal fat, and sea salt for maximum stamina recovery."
+drinkJarWeakCoffee,Weak Coffee
+drinkJarWeakCoffeeDesc,"A slightly brackish brew made by boiling coffee beans directly in sea water. Restores modest hydration and gives a brief stamina boost."
+drinkJarCucumberWater,Cucumber Water
+drinkJarCucumberWaterDesc,"Distilled drinking water infused with sliced cucumbers. Crisp, refreshing, and restores extra hydration."
+foodPickles,Sea-Brined Pickles
+foodPicklesDesc,"Crisp cucumbers pickled in boiled sea water and coarse sea salt. Restores both hunger and hydration."
+foodTunaPickleSandwich,Tuna & Pickle Sandwich
+foodTunaPickleSandwichDesc,"Two salvaged Sham sandwiches stacked with canned tuna and tangy sea-brined pickles. Safe to eat and surprisingly filling."
+drinkJarRedTea,Bug Juice
+drinkJarRedTeaDesc,Rumors Say it can clean the paint off bulkheads.
 drinkCanMegaCrush,Goldens Swallow
-
-PerceptionDesc,"Perception Tree: Pack gives Pipe Rifle, Stone Spear, and a few pipe bombs with additional related magazines."
-StrengthDesc,"Strength Tree: Pack gives Shotgun, Wooden Club, and a Stone Sledge hammer with additional related magazines."
-AgilityDesc,"Agility Tree: Pack gives Pipe Pistol, Bone Knife, and a Wooden Bow with additional related magazines."
-IntellectDesc,"Intellect Tree: Pack gives Pipe Baton, and a Robotic Sledge with additional related magazines."
-FortitudeDesc,"Fortitude Tree: Pack gives Pipe Machine Gun and Knuckle wraps with additional related magazines"
-
-LumberJackDesc,"Head-Wood harvest, Outfit-Backpack slots, Gloves-Axe Dmg+, Boots-Stamina Regen (run), Bonus- Less Stam W Axe."
-
-PreacherDesc,"Head-Discount (buy),Outfit-Dam Resist (zom),Gloves-Dam (zom),Boots-Crit heal (treated), Bonus-Crit Resist."
-
-RogueDesc,"Head-Loot stage +,Outfit-Noise-/Crouch speed+,Gloves-Pick Speed+/Break,Boots-Fall Distance+, Bonus-Cash+/Dukes+ (loot)."
-
-AthleticDesc,"Head-Buy Discount (consume),Outfit-Max Health,Gloves-Max stamina,Boots-Run Speed, Bonus-Food/Water use-."
-
-FarmerDesc,"Head-Seed chance+ (loot),Outfit-Extra Crop Chance, Gloves-Rifle Dmg+, Boots-Seed harvest chance, Bonus-Health from food+."
-
-EnforcerDesc,"Head-Barter (buy/sell),Outfit-Crit Resist,Gloves-Less fuel in vehicle,Boots-Run Speed, Bonus-44 Reload/DMG."
-
-BikerDesc,"Head-Stun resist,Outfit-Max Health,Gloves-Melee DMG+, Boots-Stamin Use (melee), Bonus-Armor+/Fuel use."
-
-ScavengerDesc,"Head-XP+ (Salvaging),Outfit-Backpack slots+,Gloves- Salvage Harvest, Boots-Salvage Stamina, Bonus-Loot Stage+."
-
-RangerDesc,"Head-Barter (buy/sell),Outfit-Max Health,Gloves-Revolver/Lever DMG+, Boots-Max stamina+, Bonus-Revolver/Lever Reload."
-
-CommandoDesc,"Head-Stun Resist,Outfit-Crit Heal, Gloves-Ranged Damage+,Boots-Run Speed+, Bonus-Recovery Item speed."
-
-AssassinDesc,"Head-Sneak Damage,Outfit-Sneak Effectiveness,Gloves-Attack Speed+(Knife, Pistol),Boots-Noise 100%, Bonus-Enemy Search."
-
-MinerDesc,"Head-Mining Harvest+,Outfit-Stamin loss-(Tools),Gloves-Block Damage (Tools),Boots-Fall Distance, Bonus-Tool Degredation."
-
-NomadDesc,"Head-Food/Water loss,Outfit-Backpack Slots+,Gloves-Damage to RADS+,Boots-Run Speed+, Bonus-Samina Recovery Cost-."
-
-NerdDesc,"Head-XP Gain,Outfit-Magazing point chance,Gloves-Baton Damage+,Boots-Fall Distance+, Bonus-Weapon/Tool Degredation."
-
-RaiderDesc,"Head-Stun Resist,Outfit-Crit Heal,Gloves-Melee Damage+,Boots-Fall Distance+, Bonus-Crit Resist+."
-
-Mission_1_Army DepotDesc, "Did you run to far away or die trying?"
-
-Mission_2_Bridge suppliesDesc, "Did you run to far away or die trying?"
-
-Mission_3_DD_62 suppliesDesc, "Did you run to far away or die trying?"
-
-adminQuestTicketDesc,"Read, accept, and complete to receive next quest.\n\nUsed for quest progression."
-
-adminSkillMagazine2Desc,"Learn 10 Crafting Skills for weapons, tools and armor instantly!\n\nYou can now craft T1 weapons and tools."
-
-resourcePaper,"Classified Document" 
-resourcePaperDesc,"EAM\n FROM: USLANTFLT\n TO: USS SAN PAULO\n MESSAGE AS FOLLOWS:\n Movement to G.S. ATL-001 to acquire TP for bunghole (and other ""supplies"")"
-
-resourceCoalDesc,"A great fuel source and a core ingredient for gunpowder.\n\nCan be made from wood in a campfire"
-resourceAcidDesc,A resource used in crafting recipes.\n\nCan be crafted in beaker at a campfire or at the chemistry station.
-
-resourceBatteryAcid,Bottle of Acid
-resourceBatteryAcidDesc,A resource used in crafting recipes.\n\nCan be extracted from a car battery at the chemistry station.
-
-resourceAnimalFat,"Fat"
+foodRawMeat,Prime Kuts
+foodRawMeatDesc,"Prime Kuts: Because nothing says 'five-star dining' like hacking up a deer in a radiated wasteland."
+Cucumber,Cucumber
+CucumberDesc,"A crisp, fresh cucumber harvested from a shipboard garden. Can be eaten raw, infused into water, or brined into pickles."
+medicalFirstAidBandage2,Band Aid
+resourceAnimalFat,Fat
 resourceAnimalFatDesc,"Fat can be eaten raw or used in cooking or other crafting recipes."
+resourceCoalDesc,"A great fuel source and a core ingredient for gunpowder.\n\nCan be made from wood in a campfire"
+resourceAcidDesc,"A resource used in crafting recipes.\n\nCan be crafted in beaker at a campfire or at the chemistry station."
+resourcePaper,Classified Document
+resourcePaperDesc,"[FF0000]TOP SECRET // EAM FLASH TRAFFIC[-]\nFROM: COMUSLANTFLT\nTO: USS SAN PAULO (CV-80)\nSUBJ: URGENT RESUPPLY DIRECTIVE\n\n1. DIVERT TO GRID SECTOR ATL-001 IMMEDIATELY.\n2. PRIORITY CARGO: ACQUIRE TP FOR BUNGHOLE (AND OTHER ""ESSENTIAL"" SUPPLIES).\n3. BURN AFTER READING."
 
-drugAntibioticsDT,Antibiotics
-drugAntibioticsDTDesc,Antibiotics can cure infections.\n\nCan be crafted in a beaker at a campfire or at the chemistry station.
+# ============================================================
+# 4. ITEMS - BUNDLES, CLASSES, ARMOR SETS & BOOKS (items.xml)
+# ============================================================
+dishongTowerBundle,Aircraft Carrier Challenge Starter Items
+dishongTowerBundleDesc,Starter items for the Aircraft carrier challenge.
+questRewardGyrocopterPartsBundle,UH-60 Parts Bundle
+Backpack,Survivor's Supply Pack
+Armor,Armor Crate
+ClassBag,Class Loadout Bag
 
-perkPackMuleRank1Desc,Disorganized
-perkPackMuleRank1LongDesc,"Who has time to organize their stuff perfectly?\nCarry 5 more items without being encumbered.\nIncreases the crafting speed of items from your inventory by 10%.\nYour pack has a 5% chance to ignore physical damage when hit."
+AVIATION ORDNANCEMAN,Aviation Ordnanceman
+AVIATIONORDNANCEMANdesc,"You are an Aviation Ordnanceman trapped aboard a locked-down aircraft carrier. You view the infested hangar bays and lower berthing decks not as a death trap, but as a controlled tactical grid that needs to be systematically purged. Unsuppressed firearms are a liability inside these echoing steel compartments, so you rely on the silent, high-lethality reach of a combat spear and heightened acoustic tracking. But when the Blood Moon sounds General Quarters, you unleash heavy deck munitions—flooding the corridors with devastating black powder, localized fires, and rocket fire to completely cleanse the hull. [FF4F00]Pack gives Pipe Rifle, Stone Spear, and a few pipe bombs.[-]"
 
-perkPackMuleRank2Desc,Bag Lady
-perkPackMuleRank2LongDesc,"You know it's in there somewhere.\nCarry an additional 5 more items without being encumbered.\nIncreases the crafting speed of items from your inventory by 20%.\nYour pack has a 10% chance to ignore physical damage when hit."
+FLIGHT DECK BOSS,Flight Deck Boss
+FLIGHTDECKBOSSdesc,"When the carrier battle group fell silent, you seized control of the flight deck and established a strict naval hierarchy. You do not waste time with elegant maneuvers; your authority is written in raw kinetic force on the front lines. To your unit, you are an impenetrable bulkhead protector; to the hostiles swarming the hangar bays, you are an unstoppable, fast-moving breach-and-clear nightmare who shatters bones and commands the firing line with devastating shock tactics.[FF4F00] Pack gives Pipe Shotgun, Wooden Club, and a Stone Sledgehammer.[-]"
 
-perkPackMuleRank3Desc,Neat and Tidy
-perkPackMuleRank3LongDesc,"You know exactly where everything is.\nCarry 5 additional items without being encumbered.\nIncreases the crafting speed of items from your inventory by 30%.\nYour pack has a 15% chance to ignore physical damage when hit."
+AIR WING RECON,Air Wing Recon
+AIRWINGRECONdesc,"Before the carrier was quarantined under lockdown, you operated as an elite phantom in the shadows of the catwalks and lower decks. You know that weapon discharges inside these enclosed steel hulls draw the entire swarm, so you shed heavy gear for silent padding and trade ballistic rounds for silent arrows. You have mastered navigating the pitch-black reactor and engine rooms entirely undetected. To the hostiles stalking the flight deck, you are a lethal ghost—leaving nothing behind but cold bodies with arrows through their eyes.[FF4F00] Pack gives Pipe Pistol, Bone Knife, and a Primitive Bow.[-]"
 
-perkPackMuleRank4Desc,ShipShape
-perkPackMuleRank4LongDesc,"You just passed inspection, private.\nCarry 6 more items without being encumbered.\nIncreases the crafting speed of items from your inventory by 40%.\nYour pack has a 20% chance to ignore physical damage when hit."
+CATAPULT SYSTEMS CHIEF,Catapult Systems Chief
+CATAPULTSYSTEMSCHIEFdesc,"You view this containment failure aboard the carrier strictly as a critical mechanical optimization problem. While other units expend ammunition in desperate, chaotic brawls, you dictate the parameters of deck defense from the safety of the Primary Flight Control tower. Utilizing high-voltage stun batons and automated robotic armaments, you systematically funnel hostile forces into narrow companionways, monitoring the lockdown behind a wall of automated defense networks and crossfire. [FF4F00]Pack gives Pipe Baton, and a Robotic Sledge.[-]"
 
-perkPackMuleRank5Desc,Pack Mule
-perkPackMuleRank5LongDesc,"Now you're showing off! You're either part mule or strongman.\nCarry 6 more items without being encumbered.\nIncreases the crafting speed of items from your inventory by 50%.\nYour pack has a 25% chance to ignore physical damage when hit."
+HAZMAT DECK SURVIVOR,Hazmat Deck Survivor
+HazmatDeckSurvivorDesc,"The bioweapon quarantine failed, but your physiology completely adapted to the pathogen, transforming you into the ultimate close-quarters combat asset. You refuse to hide behind blast doors or rely on automated defense networks; you let the brutal meat-grinder of the carrier's steel interior forge your body into a fortress of absolute endurance. Operating with an unnaturally accelerated healing factor, you act as a localized storm either boxing hostiles into paste in tight companionways or locking your boots to the flight deck as an unstoppable, walking machine-gun turret.[FF4F00] Pack gives Pipe Machine Gun and Knuckle Wraps.[-]"
+
+LumberJack,Lumberjack Armor Set
+LumberJackDesc,"Head-Wood harvest, Outfit-Backpack slots, Gloves-Axe Dmg+, Boots-Stamina Regen (run), Bonus- Less Stam W Axe."
+Preacher,Preacher Armor Set
+PreacherDesc,"Head-Discount (buy),Outfit-Dam Resist (zom),Gloves-Dam (zom),Boots-Crit heal (treated), Bonus-Crit Resist."
+Rogue,Rogue Armor Set
+RogueDesc,"Head-Loot stage +,Outfit-Noise-/Crouch speed+,Gloves-Pick Speed+/Break,Boots-Fall Distance+, Bonus-Cash+/Dukes+ (loot)."
+Athletic,Athletic Armor Set
+AthleticDesc,"Head-Buy Discount (consume),Outfit-Max Health,Gloves-Max stamina,Boots-Run Speed, Bonus-Food/Water use-."
+Farmer,Farmer Armor Set
+FarmerDesc,"Head-Seed chance+ (loot),Outfit-Extra Crop Chance, Gloves-Rifle Dmg+, Boots-Seed harvest chance, Bonus-Health from food+."
+Enforcer,Enforcer Armor Set
+EnforcerDesc,"Head-Barter (buy/sell),Outfit-Crit Resist,Gloves-Less fuel in vehicle,Boots-Run Speed, Bonus-44 Reload/DMG."
+Biker,Biker Armor Set
+BikerDesc,"Head-Stun resist,Outfit-Max Health,Gloves-Melee DMG+, Boots-Stamin Use (melee), Bonus-Armor+/Fuel use."
+Scavenger,Scavenger Armor Set
+ScavengerDesc,"Head-XP+ (Salvaging),Outfit-Backpack slots+,Gloves- Salvage Harvest, Boots-Salvage Stamina, Bonus-Loot Stage+."
+Ranger,Ranger Armor Set
+RangerDesc,"Head-Barter (buy/sell),Outfit-Max Health,Gloves-Revolver/Lever DMG+, Boots-Max stamina+, Bonus-Revolver/Lever Reload."
+Commando,Commando Armor Set
+CommandoDesc,"Head-Stun Resist,Outfit-Crit Heal, Gloves-Ranged Damage+,Boots-Run Speed+, Bonus-Recovery Item speed."
+Assassin,Assassin Armor Set
+AssassinDesc,"Head-Sneak Damage,Outfit-Sneak Effectiveness,Gloves-Attack Speed+(Knife, Pistol),Boots-Noise 100%, Bonus-Enemy Search."
+Miner,Miner Armor Set
+MinerDesc,"Head-Mining Harvest+,Outfit-Stamin loss-(Tools),Gloves-Block Damage (Tools),Boots-Fall Distance, Bonus-Tool Degredation."
+Nomad,Nomad Armor Set
+NomadDesc,"Head-Food/Water loss,Outfit-Backpack Slots+,Gloves-Damage to RADS+,Boots-Run Speed+, Bonus-Samina Recovery Cost-."
+Nerd,Nerd Armor Set
+NerdDesc,"Head-XP Gain,Outfit-Magazing point chance,Gloves-Baton Damage+,Boots-Fall Distance+, Bonus-Weapon/Tool Degredation."
+Raider,Raider Armor Set
+RaiderDesc,"Head-Stun Resist,Outfit-Crit Heal,Gloves-Melee Damage+,Boots-Fall Distance+, Bonus-Crit Resist+."
+Electrical Skill Book,Electrical Skill Book
+adminSkillElectricMagazineDesc,Read to permanently increase your Electrician crafting skill by 1 level.
+Medical Skill Book,Medical Skill Book
+adminSkillMedicalMagazineDesc,Read to permanently increase your Medical crafting skill by 1 level.
+Cooking Skill Book,Cooking Skill Book
+adminSkillCookingMagazineDesc,Read to permanently increase your Food crafting skill by 1 levels.
+Workstation Skill Book,Workstation Skill Book
+adminSkillWorkstationMagazineDesc,Read to permanently increase your Workstations crafting skill by 1 level.
+Vehicle Skill Book,Vehicle Skill Book
+adminSkillVehicleMagazineDesc,Read to permanently increase your Vehicles crafting skill by 1 levels.
+Mission_1_Army Depot,Mission Orders: Army Depot
+Mission_1_Army DepotDesc,"Did you run to far away or die trying?"
+Mission_2_Bridge supplies,Mission Orders: Bridge Supplies
+Mission_2_Bridge suppliesDesc,"Did you run to far away or die trying?"
+Mission_3_DD_62,Mission Orders: Destroyer DDG-51
+Mission_3_DD_62 suppliesDesc,"Did you run to far away or die trying?"
+ticketDefendJoel,Orders: Stand With Trader Joel
+ticketDefendJoelDesc,"Use this voucher to commit to defending Trader Joel's outpost against the incoming horde."
+ticketWalkAway,Orders: Walk Away
+ticketWalkAwayDesc,"Use this voucher to turn your back on the outpost and walk away into the wasteland."
+
+============================================================
+
+
+5. BLOCKS - WORKSTATIONS, LIGHTS, CROPS & PROPS (blocks.xml)
+
+
+============================================================
+
+ConcreteMixer,Industrial Concrete Mixer
+turningTable,Turning Lathe
+millingMachine,Milling Machine
+drillingMachine,Drill Press
+weaponWorkbench,Weapon Workbench
+steelWorkbench,Steel Workbench
+oilPump1,Oil Pump
+oilPump2,Oil Pump
+ChemiestationCustom,Shipboard Chemistry Station
+ChemiestationCustomDesc,"A heavy-duty chemical processing station salvaged for shipboard synthesis and fuel refinement."
+cntCollapsedDewCollector,Broken Dew Collector (Needs 50 Polymers to Upgrade)
+plantedCucumber_plant1,Cucumber (Seed)
+plantedCucumber_plant1Desc,"Plant in a farm plot or fertile soil to grow fresh cucumbers. Essential for crafting Cucumber Water and Salted Pickles."
+plantedCucumber_plant2,Cucumber (Growing)
+plantedCucumber_plant2Desc,"A growing cucumber vine. Give it time to mature before harvesting."
+plantedCucumber_plantHarvest,Cucumber (Ripe)
+plantedCucumber_plantHarvestDesc,"A ripe cucumber vine ready to harvest for fresh cucumbers and seeds."
+ceilingLight05,Flush Ceiling Light
+ceilingLight05Desc,"A compact, centered overhead ceiling fixture. Hold [E] to toggle power or adjust light color and brightness."
+recessedLight,Recessed Ceiling Light
+recessedLightDesc,"A flush-mounted square ceiling light panel. Hold [E] to toggle power or customize color and range."
+lightPanelLEDBlack,Black LED Ceiling Panel
+lightPanelLEDBlackDesc,"A modern black-framed overhead LED panel. Hold [E] to toggle power or customize color and brightness."
+lightWallGooseneckGrey,Grey Gooseneck Wall Light
+lightWallGooseneckGreyDesc,"An industrial wall-mounted gooseneck sconce. Hold [E] to toggle power or customize color and brightness."
+tableLampLight01White,White Table Lamp
+tableLampLight01WhiteDesc,"A classic fabric-shaded table lamp for quarters and cabins. Hold [E] to toggle power or adjust lighting."
+endTableLamp,End Table Lamp
+endTableLampDesc,"A compact bedside or desk lamp. Hold [E] to toggle power or adjust light color and intensity."
+deskLampLight02Brown,Brown Desk Lamp
+deskLampLight02BrownDesc,"A metal-shaded task lamp in a brown finish. Hold [E] to toggle power or adjust light color and brightness."
+deskLampLight02Green,Green Banker Desk Lamp
+deskLampLight02GreenDesc,"A classic green-shaded brass desk lamp for navigation desks and offices. Hold [E] to toggle power or adjust lighting."
+deskLampLight02Blue,Blue Desk Lamp
+deskLampLight02BlueDesc,"A metal-shaded task lamp in a navy blue finish. Hold [E] to toggle power or adjust light color and brightness."
+U-Boat,U-Boat
+U-BoatS2,Damaged U-Boat
+U-BoatDesc,"A decommissioned naval submarine. Can be searched for supplies and salvaged for metal, mechanical, and electrical parts with a wrench."
+missileOrdnanceDesc,"Military aerial ordnance. Can be searched for munitions and salvaged for gunpowder, guidance electronics, mechanical parts, and rocket components with a wrench."
+AGM-65Maverick,AGM-65 Maverick
+PL-11 (2),PL-11 Dual Rack
+AH-64 Apache,AH-64 Apache Helicopter
+atvpuma,ATV Puma
+BTR80,BTR-80 Armored Personnel Carrier
+MilitaryTrailer,Military Trailer
+MilitaryCommandoSwitch,Commando Terminal Switch
+CF_CWIS_Base,CIWS
+CF_CWIS_Turret_Up_60,5D CIWS Turret
+CF_CWIS_Turret_Up_30,5D CIWS Turret
+CF_CWIS_Turret_Straight,5D CIWS Turret
+CF_CWIS_Turret_Down_65,5D CIWS Turret
+CF_CWIS_Turret_Down_45,5D CIWS Turret
+CF_HEMTT_CIWIS,5D CIWS HEMTT
+CF_HEMTT_Patriot,5D Patriot HEMTT
+CF_HEMTT_Patriot_Launcher,5D Patriot Launcher
+CF_HEMTT_Patriot_Trailer,5D Patriot Trailer
+CF_HEMTT_Patriot_Trailer_Full,5D Patriot Trailer Full
+
+============================================================
+
+
+6. PROGRESSION & PERKS (progression.xml)
+
+
+============================================================
 
 perkGreaseMonkeyRank1Desc,Wheely good
-perkGreaseMonkeyRank1LongDesc,Congratulations - you are now as smart as a primitive human!\n\nCraft wheels 33% cheaper.\n\nRepair kits are 10 percent more effective on vehicles.
-
+perkGreaseMonkeyRank1LongDesc,"Congratulations - you are now as smart as a primitive human!\n\nCraft wheels 33% cheaper.\n\nRepair kits are 10 percent more effective on vehicles."
 perkGreaseMonkeyRank2Desc,Oil be back
 perkGreaseMonkeyRank2LongDesc,"Not quite a fully-fledged grease monkey, but at least it's a start.\n\nRepair kits are 20 percent more effective on vehicles."
-
 perkGreaseMonkeyRank3Desc,Life's a gas
-perkGreaseMonkeyRank3LongDesc,Now you're starting to know your way around a toolbox!\n\nRepair kits are 30 percent more effective on vehicles.
-
+perkGreaseMonkeyRank3LongDesc,"Now you're starting to know your way around a toolbox!\n\nRepair kits are 30 percent more effective on vehicles."
 perkGreaseMonkeyRank4Desc,Not very basic
 perkGreaseMonkeyRank4LongDesc,"Your mechanical prowess is that of a professional pit crew!\n\nRepair kits are 40 percent more effective on vehicles."
-
 perkGreaseMonkeyRank5Desc,At last!!
 perkGreaseMonkeyRank5LongDesc,"You're a full-on aeronautical MacGyver.\nCraft UH-60 parts 33% cheaper.\n\nRepair kits are 50 percent more effective on vehicles."
-
 vehiclesT1,Tier 1: Wheels
 vehiclesT2,Tier 2: Oil
 vehiclesT3,Tier 3: Gas Cans
 vehiclesT4,Tier 4: Acid
 vehiclesT5,Tier 5: Flight
 
+============================================================
 
-questRewardGyrocopterPartsBundle,UH-60 Parts Bundle
-meleeWpnBladeT1HuntingKnife,Prison shank
-meleeWpnBladeT3Machete,Devils' Blade
-gunBowT0PrimitiveBow,Techie's Silent Sentinel
-gunHandgunT1Pistol,Angelacus' Water Pistol
 
-zombieNavyCaptain,Officer Striker
-zombieNavyFeralCaptain,Major Payne
-zombieNavyRadiatedCaptain,Captain Hook line and sinker
+7. ENTITIES - TRADERS, ZOMBIES, ANIMALS & LOOT BAGS (entityclasses.xml)
 
-zombieNavySeaman,Seaman
-zombieNavyFeralSeaman,Petty officer Willie
-zombieNavyRadiatedSeaman,Master Chief Johnson
 
-npcTraderJen, Dawnrox
-npcTraderJoel, Shadow_Floodlight
+============================================================
 
+npcTraderJen,Dawnrox
+npcTraderJoel,Shadow_Floodlight
+Devils_Pup,Devil's Pup
+MicroTech,MicroTech Soldier
+FlippinMonkey,Flippin' Monkey
+Biker Bag,Duffle Bag
+Chip Bag,Duffle Bag
+Duffle Bag 2,Duffle Bag
+Medical Bag,Duffle Bag
+Confiscated bag,Duffle Bag
+Wight Bag,Duffle Bag
+Mutant Bag,Duffle Bag
+Thug Bag,Duffle Bag
+Party Bag,Duffle Bag
+Cop Bag,Duffle Bag
+Utility Bag,Duffle Bag
+Lumber Bag,Duffle Bag
+Soldier Bag,Duffle Bag
+Big Bag,Duffle Bag
+Rancher Bag,Duffle Bag
+Janitor Bag,Duffle Bag
+Bio Bag,Duffle Bag
 zombieBiker,Devilskut
 zombieBikerFeral,Feral Devilskut
 zombieBikerRadiated,Radiated Devilskut
 zombieBikerCharged,Charged Devilskut
 zombieBikerInfernal,Infernal Devilskut
-
 zombieBoe,w00kie n00kie
 zombieBoeFeral,Feral w00kie n00kie
 zombieBoeRadiated,Radiated w00kie n00kie
 zombieBoeCharged,Charged w00kie n00kie
 zombieBoeInfernal,Infernal w00kie n00kie
-
 zombieBurnt,FlameWizo
 zombieBurntFeral,Feral FlameWizo
 zombieBurntRadiated,Radiated Smokey_Prime
 zombieBurntCharged,Charged Smokey_Prime
 zombieBurntInfernal,Infernal Smokey_Prime
-
 zombieDarlene,Loveshack65
 zombieDarleneFeral,Feral Loveshack65
 zombieDarleneRadiated,Radiated Loveshack65
 zombieDarleneCharged,Charged Loveshack65
 zombieDarleneInfernal,Infernal Loveshack65
-
 zombieJanitor,HellsJanitor
 zombieJanitorFeral,Feral HellsJanitor
 zombieJanitorRadiated,Radiated HellsJanitor
 zombieJanitorCharged,Charged HellsJanitor
 zombieJanitorInfernal,Infernal HellsJanitor
-
 zombieLab,CharmCuddler
 zombieLabFeral,Feral CharmCuddler
 zombieLabRadiated,Radiated CharmCuddler
 zombieLabCharged,Charged CharmCuddler
 zombieLabInfernal,Infernal CharmCuddler
-
 zombieLumberjack,Zenn5150
 zombieLumberjackFeral,Feral Zenn5150
 zombieLumberjackRadiated,Radiated Zenn5150
 zombieLumberjackCharged,Charged Zenn5150
 zombieLumberjackInfernal,Infernal Zenn5150
-
 zombieMaleHazmat,Riven
 zombieMaleHazmatFeral,Feral Riven
 zombieMaleHazmatRadiated,Radiated Riven
 zombieMaleHazmatCharged,Charged Riven
 zombieMaleHazmatInfernal,Infernal Riven
-
 zombieMarlene,HazelDream
 zombieMarleneFeral,Feral HazelDream
 zombieMarleneRadiated,Radiated HazelDream
 zombieMarleneCharged,Charged HazelDream
 zombieMarleneInfernal,Infernal HazelDream
-
 zombieMoe,Angelacus
 zombieMoeFeral,Feral Angelacus
 zombieMoeRadiated,Radiated Angelacus
 zombieMoeCharged,Charged Angelacus
 zombieMoeInfernal,Infernal Angelacus
-
 zombieNurse,KatsPurr
 zombieNurseFeral,Feral Katspurr
 zombieNurseRadiated,Radiated KatsPurr
 zombieNurseCharged,Charged KatsPurr
 zombieNurseInfernal,Infernal KatsPurr
-
 zombieYo,PitchieB
 zombieYoFeral,Feral PitchieB
 zombieYoRadiated,Radiated PitchieB
 zombieYoCharged,Charged PitchieB
 zombieYoInfernal,Infernal PitchieB
-
 zombieTomClark,Humble_Donkee
 zombieTomClarkRadiated,Radiated Humble_Donkee
 zombieTomClarkFeral,Feral Humble_Donkee
 zombieTomClarkCharged,Charged Humble_Donkee
 zombieTomClarkInfernal,Infernal Humble_Donkee
-
 zombiePartyGirl,ElainethePaine
 zombiePartyGirlFeral,Feral ElainethePaine
 zombiePartyGirlRadiated,Radiated Elainethepaine
 zombiePartyGirlCharged,Charged ElainethePaine
 zombiePartyGirlInfernal,Infernal ElainethePaine
-
 zombieBusinessMan,LobitoGamingTV
 zombieBusinessManFeral,Feral LobitoGamingTV
 zombieBusinessManRadiated,Radiated LobitoGamingTV
 zombieBusinessManCharged,Charged LobitoGamingTV
 zombieBusinessManInfernal,Infernal LobitoGamingTV
-
 zombieSoldier,Techie
 zombieSoldierFeral,Feral Techie
 zombieSoldierRadiated,Radiated Techie
 zombieSoldierCharged,Charged Techie
 zombieSoldierInfernal,Infernal Techie
-
 zombieJoe,Cran5000
 zombieJoeFeral,Feral Cran5000
 zombieJoeRadiated,Radiated Cran5000
 zombieJoeCharged,Charged Cran5000
 zombieJoeInfernal,Infernal Cran5000
-
 zombieSteve,Frantic_Dan
 zombieSteveFeral,Feral Frantic_Dan
 zombieSteveRadiated,Radiated Frantic_Dan
 zombieSteveCharged,Charged Frantic_Dan
 zombieSteveInfernal,Infernal Frantic_Dan
-
 zombieRancher,The Cog
 zombieRancherFeral,The Feral Cog
 zombieRancherRadiated,The Radiated Cog
 zombieRancherCharged,The Charged Cog
-zombieRancherInfernal ,The Infernal Cog
-
+zombieRancherInfernal,The Infernal Cog
 zombieChuck,Chip
 zombieChuckFeral,Tiny Chunk
 zombieChuckRadiated,Chuckles
 zombieChuckCharged,Chuckster
 zombieChuckInfernal,Chucky Cheese
-
 zombieSteveCrawler,LT Dan
 zombieSteveCrawlerFeral,Feral LT Dan
-
-animalchicken,Nugget
-
-animalWolf,Korbulas
-animalDireWolf,Raging Korbulas
-
-animalRabbit,Killer Bunny
-animalZombieBear,Reclining Gamer
-
-animalZombieVulture,VultureGeist
-animalZombieVultureRadiated,Spicy Dragonfly
-
-zombieWightFeral,Feral DeathAngel
-zombieWightRadiated,Radiated DeathAngel
-zombieWightCharged,Charged DeathAngel
-zombieWightInfernal,Infernal DeathAngel
-
-animalSnake,Viper 7
-animalSnakeRadiated,Spicy Viper 7
-
-animalMountainLion,KatPop
-
-animalBear,angeleyes_1971
-
-animalBearSmall,Baby angeleyes_1971
-
 zombieUtilityWorker,Marwillie
-zombieUtilityWorkerFeral, Feral Marwillie
-zombieUtilityWorkerRadiated,Radiated Marwillie "Marco"
-zombieUtilityWorkerCharged,Charged Marwillie "Marco"
-zombieUtilityWorkerInfernal,Infernal Marwillie "Marco"
-
+zombieUtilityWorkerFeral,Feral Marwillie
+zombieUtilityWorkerRadiated,"Radiated Marwillie ""Marco"""
+zombieUtilityWorkerCharged,"Charged Marwillie ""Marco"""
+zombieUtilityWorkerInfernal,"Infernal Marwillie ""Marco"""
 zombieArlene,JynxdGinger79
 zombieArleneFeral,Feral JynxdGinger79
 zombieArleneRadiated,Radiated JynxdGinger79
 zombieArleneCharged,Charged JynxdGinger79
 zombieArleneInfernal,Infernal JynxdGinger79
-
 zombieSpider,NuttyMonkey15
 zombieSpiderFeral,Feral NuttyMonkey15
 zombieSpiderRadiation,Radiated NuttyMonkey15
 zombieSpiderCharged,Charged NuttyMonkey15
 zombieSpiderInfernal,Infernal NuttyMonkey15
-
 zombieScreamer,MoonLuna
 zombieScreamerFeral,Feral MoonLuna
 zombieScreamerRadiated,Radiated MoonLuna
 zombieScreamerCharged,Charged MoonLuna
 zombieScreamerInfernal,Infernal MoonLuna
-
 zombieSkateboarder,Capp00
 zombieSkateboarderFeral,Feral Capp00
 zombieSkateboarderRadiated,Radiated Capp00
 zombieSkateboarderCharged,Charged Capp00
 zombieSkateboarderInfernal,Infernal Capp00
-
 zombieFatHawaiian,Shrader
 zombieFatHawaiianFeral,Feral Shrader
 zombieFatHawaiianRadiated,Radiated Shrader
 zombieFatHawaiianCharged,Charged Shrader
 zombieFatHawaiianInfernal,Infernal Shrader
-
 zombieFemaleFat,GizmosGifts
 zombieFemaleFatFeral,Feral GizmosGifts
 zombieFemaleFatRadiated,Radiated GizmosGifts
 zombieFemaleFatCharged,Charged GizmosGifts
 zombieFemaleFatInfernal,Infernal GizmosGifts
-
 zombieMutated,HamandLiz
 zombieMutatedFeral,HamandLiz Feral
 zombieMutatedRadiated,HamandLiz Radiated
 zombieMutatedCharged,Charged HamandLiz
 zombieMutatedInfernal,Infernal HamandLiz
+zombieWightFeral,Feral DeathAngel
+zombieWightRadiated,Radiated DeathAngel
+zombieWightCharged,Charged DeathAngel
+zombieWightInfernal,Infernal DeathAngel
+animalchicken,Nugget
+animalWolf,Korbulas
+animalDireWolf,Raging Korbulas
+animalRabbit,Killer Bunny
+animalZombieBear,Reclining Gamer
+animalZombieVulture,VultureGeist
+animalZombieVultureRadiated,Spicy Dragonfly
+animalSnake,Viper 7
+animalSnakeRadiated,Spicy Viper 7
+animalMountainLion,KatPop
+animalBear,angeleyes_1971
+animalBearSmall,Baby angeleyes_1971
 
-# ============================================================
-# CHALLENGES - GROUPS
-# ============================================================
+============================================================
+
+
+8. CHALLENGES (challenges.xml)
+
+
+============================================================
 
 challengeGroupBasics,Start Mission
 challengeGroupBasicsReward,Find Trader
-
 challengeGroupKill,Kill some Zed heads!
 challengeGroupKillReward,Rewards XP
-
-challengeGroupGatherer,Gather Parts ,Find materials to build an UH-60
+challengeGroupGatherer,"Gather Parts - Find materials to build an UH-60"
 challengeGroupGathererReward,Rewards XP
-
-challengeGroupGatherer2,Gather more Parts, Find materials to build an UH-60
+challengeGroupGatherer2,"Gather more Parts - Find materials to build an UH-60"
 challengeGroupGatherer2Reward,Rewards XP
-
 challengeGroupEscape,Craft UH-60 and find TRADERS
 challengeGroupEscapeReward,Rewards XP
-
-
-# ============================================================
-# CHALLENGES - INDIVIDUAL
-# ============================================================
-
-# --- Start Mission ---
+challengeGroupTradersQuests,Meet the Traders
+challengeRewardBonusTradersReward,Rewards XP
 challengeKillZombiesACC10Short,10 zombies
 challengeKillZombiesACC10Desc,"Kill 10 Zombies and find the Trader.\n\nThe trader is located in medical on Deck 10, just below the Mess Hall .\n\nThe Traders have rewards and missions for you to complete the Aircraft Carrier Challenge."
-
-# --- Kill some Zed heads! ---
 challengeKillZombiesACC100Short,100 zombies
-challengeKillZombiesACC100Desc,"Kill 100 Zombies.\n\nGoal is to eliminate 500 Zombies and earn XP through multiple smaller stages the earn a M60 machine gun."
-
+challengeKillZombiesACC100Desc,"Kill 100 Zombies."
 challengeKillZombiesACC200Short,200 zombies
-challengeKillZombiesACC200Desc,"Kill 200 Zombies.\n\nGoal is to eliminate 500 Zombies and earn XP through multiple smaller stages the earn a M60 machine gun."
-
+challengeKillZombiesACC200Desc,"Kill 200 Zombies."
 challengeKillZombiesACC300Short,300 zombies
-challengeKillZombiesACC300Desc,"Kill 300 Zombies.\n\nGoal is to eliminate 500 Zombies and earn XP through multiple smaller stages the earn a M60 machine gun."
-
+challengeKillZombiesACC300Desc,"Kill 300 Zombies."
 challengeKillZombiesACC400Short,400 zombies
-challengeKillZombiesACC400Desc,"Kill 400 Zombies. \n\nGoal is to eliminate 500 Zombies and earn XP through multiple smaller stages the earn a M60 machine gun."
-
+challengeKillZombiesACC400Desc,"Kill 400 Zombies."
 challengeKillZombiesACC500Short,500 zombies
-challengeKillZombiesACC500Desc,"Kill 500 Zombies for a M60  Machine gun."
-
+challengeKillZombiesACC500Desc,"Kill 500 Zombies."
 challengeKillZombiesACC1000Short,1000 zombies
 challengeKillZombiesACC1000Desc,"Kill 1000 Zombies.\n\nNow you're just showing off!"
-
-# --- Gather Steel ---
+challengeKillVulturesShort,50 vultures
+challengeKillVulturesDesc,"Kill 50 Vultures circling the flight deck and surrounding waters."
 challengeGatherSteelShort,Collect 200 forged steel
 challengeGatherSteelDesc,"Gather or Forge 200 forged steel.\n\nForging Requires a crucible that unlocks with 50/50 workbench magazine."
 challengeGatherSteelHint,Gather or forge this item
-
-# --- Gather Springs  ---
 challengeGatherSpringsShort,Collect 50 Springs
 challengeGatherSpringsDesc,"Find 50 Springs"
 challengeGatherSpringsHint,Wrench vehicles and machinery
-
-# --- Gather Mechanical Parts ---
 challengeGatherMechanicalPartsShort,Collect 60 mechanical parts
 challengeGatherMechanicalPartsDesc,"Find 60 mechanical parts."
 challengeGatherMechanicalPartsHint,Wrench office chairs and tool boxes
-
-# --- Gather Electrical Parts ---
 challengeGatherElectricalPartsShort,Collect 40 electrical parts
 challengeGatherElectricalPartsDesc,"Find 40 electrical parts."
 challengeGatherElectricalPartsHint,Wrench electronics and computers
-
-# --- Gather Leather ---
 challengeGatherLeatherShort,Collect 50 Leather
 challengeGatherLeatherDesc,"Find 50 Leather."
 challengeGatherLeatherHint,Wrench or scrap Office chairs
-
-# --- Gather Duct Tape ---
 challengeGatherDuctTapeShort,Collect 40 Duct Tape
 challengeGatherDuctTapeDesc,"Find or craft 40 Duct Tape."
 challengeGatherDuctTapeHint,Loot or craft
-
-# --- Gather Headlights ---
 challengeGatherHeadlightsShort,Collect 10 Headlights
 challengeGatherHeadlightsDesc,"Find 10 Headlights."
-challengeGatherHeadlightsHint,Wrench vehicles, projectors or loot  
-
-# --- Gather Metal Pipes ---
+challengeGatherHeadlightsHint,Wrench vehicles, projectors or loot
 challengeGatherMetalPipesShort,Collect 50 Metal Pipes
-challengeGatherMetalPipesDesc, "Find or craft 50 Metal Pipes."
+challengeGatherMetalPipesDesc,"Find or craft 50 Metal Pipes."
 challengeGatherMetalPipesHint,Wrench vehicles, plumbing or pipes
-
-# --- Gather Crucible ---
 challengeGatherCrucibleShort,Find or craft crucible
-challengeGatherCrucibleDesc,Find or craft crucible.\n\nThe crucible unlocks with 50/50 workbench magazines and is rarely found in loot.\n\nCompleting the bridge mission will give you a chance to obtain this item.
+challengeGatherCrucibleDesc,"Find or craft crucible.\n\nThe crucible unlocks with 30/30 workbench magazines and is rarely found in loot.\n\nCompleting the bridge mission will give you a chance to obtain this item."
 challengeGatherCrucibleHint,Find or craft this item
-
-# --- Gather Wheels ---
 challengeGathervehicleWheelsShort,Collect 3 Wheels
 challengeGathervehicleWheelsDesc,"Find or craft 3 wheels for the UH-60"
 challengeGathervehicleWheelsHint,Loot or craft wheels
-
-# --- Gather Engines ---
 challengeGathersmallEngineShort,Collect 2 Engines
 challengeGathersmallEngineDesc,"Find 2 Engines for the UH-60"
 challengeGathersmallEngineHint,Wrench vehicles or engines
-
-# --- Gather Batteries ---
 challengeGatherBatteriesShort,Collect 2 batteries
 challengeGatherBatteriesDesc,"Find 2 batteries for the UH-60"
 challengeGatherBatteriesHint,Wrench vehicles or check battery banks
-
-# --- Craft UH-60 Accessories ---
 challengeGatherUH-60AccessoriesShort,Craft UH-60 Accessories
-challengeGatherUH-60AccessoriesDesc,"Use parts collected to craft UH-60 Accessories.\n\nRequires skill 50/50 in vehicle magazines to craft."
+challengeGatherUH-60AccessoriesDesc,"Use parts collected to craft UH-60 Accessories.\n\nRequires skill 30/30 in vehicle magazines to craft."
 challengeGatherUH-60AccessoriesHint,Craft UH-60 Accessories
-
-# --- Craft UH-60 Chassis  ---
 challengeGatherUH-60ChassisShort,Craft UH-60 Chassis
-challengeGatherUH-60ChassisDesc,"Use parts collected to craft UH-60 Chassis.\n\nRequires skill 50/50 in vehicle magazines to craft."
+challengeGatherUH-60ChassisDesc,"Use parts collected to craft UH-60 Chassis.\n\nRequires skill 30/30 in vehicle magazines to craft."
 challengeGatherUH-60ChassisHint,Craft UH-60 Chassis
-# --- Craft UH-60  ---
 challengeGatherUH-60Short,Craft UH-60
-challengeGatherUH-60Desc,"Use parts collected to craft UH-60.\n\nRequires skill 50/50 in vehicle magazines to craft.\n\nDont forget to gas it up."
+challengeGatherUH-60Desc,"Use parts collected to craft UH-60.\n\nRequires skill 30/30 in vehicle magazines to craft.\n\nDont forget to gas it up."
 challengeGatherUH-60Hint,Craft UH-60
-
-# --- Trader Jen ---
 challengeMeetJenShort,Meet Trader Dawnrox
 challengeMeetJenDesc," You can find Trader Dawnrox in the makeshift sickbay at Jen's clinic. She is friendlier than Trader Rekt and deals mostly in Medical supplies."
-
-# --- Trader Hugh ---
 challengeMeetHughShort,Meet Trader Hugh
 challengeMeetHughDesc,"Trader Hugh is a grizzled veteran holed up in his Army Surplus Store in the front of the ship. Hugh Got It. He's the guy to talk to for Weapons and Ammunitions from his personal reserve."
-
-# --- Trader Joel ---
 challengeMeetJoelShort,Meet Trader Shadow_Floodlight
 challengeMeetJoelDesc,"Track down Trader Shadow_Floodlight at his heavily fortified Hunter's Camp. Try and not bring any of those zed heads with you."
-
+challenge_reward_500xp,500 XP
+challenge_reward_1000xp,1000 XP
+challenge_reward_2000xp,2000 XP
+challenge_reward_2500xp,2500 XP
 challenge_reward_5000xp,5000 XP + M60
+challenge_reward_10000xp,10000 XP
 challenge_reward_ACCEnding,??
-challenge_ACCStarting_500xp,+4 SP Armor and +10 Magazine Skill
+challenge_ACCStarting_500xp,+4 SP and wrench
 
-loadingTipAircraft1_title,Seeds
-loadingTipAircraft1,"All seed crafting is unlocked by default, and some seeds only require a couple of food items to make. There are NO useable farm plots on the ship ..."
+============================================================
 
-loadingTipAircraft2_title,Jars
-loadingTipAircraft2,"The jar return should be set to ZERO, They can be found or crafted in the forge. "
 
-loadingTipAircraft3_title,Skill Magazines
-loadingTipAircraft3,"Skill magazines are shared to all players and all zombies have a chance to give certain types of magazines. "
+9. QUESTS & TUTORIALS (quests.xml)
 
-loadingTipAircraft4_title,Cucumbered?
-loadingTipAircraft4,"Loot is an integral part to completing this challenge you have a larger backpack and a greater chance to become encumbered. Heavy bags is the common cause of death onboard the ship."
 
-loadingTipAircraft5_title,Water Source
-loadingTipAircraft5,"Look for destroyed dew collectors they usually have a pool of water nearby."
-
-loadingTipAircraft6_title,Resources
-loadingTipAircraft6,"Resources are scarce in the ship, but you will be able to find or craft everything you need to complete the challenge. Some resources, like old cash, can be used in recipes - so make sure you check the recipes for EVERYTHING. Also, some of the rarer resources, like acid, can now be crafted. It can also be looted from zombies - along with antibiotics and beakers."
-
-loadingTipAircraft7_title,Crafting
-loadingTipAircraft7,"Crafting workstations, and tools like the crucible, and vehicles themselves, take fewer magazines to read before they unlock."
-
-loadingTipAircraft8_title,Cheating
-loadingTipAircraft8,"Trying to leave the ship other than by an UH-60 helicopter is not advised . The ground is SPICY and will end your challenge ...."
-
-loadingTipAircraft9_title,Lost Are We?
-loadingTipAircraft9,"If you are lost on where to travel to next, there may have been a kind soul who left directions in the quest instructions or use maps located through out the ship. Let's be real though, men neither ask for directions nor read instructions!"
-
-loadingTipAircraft10_title,Special Thanks
-loadingTipAircraft10,"Thanks to w00kien00kie for the custom code, Khelldon for the custom menu, Frantic_Dan for UI ideas."
-
-loadingTipAircraft11_title,Horde Night
-loadingTipAircraft11,"Horde nights, better suck it up, buttercup. This should be set to 7 days , to die! "
-
-loadingTipAircraft12_title,Aircraft Resources
-loadingTipAircraft12,"There are many changes from vanilla for resource gathering. Clay soil, for example, can be found by harvesting potted plants, farm plots, and destroyed stone."
-
-loadingTipAircraft13_title,Search Everywhere - Check Everything
-loadingTipAircraft13,"For a military vessel, there are considerable nooks, crannies, hidey holes and hidden stashes all over the place. Some say there are hidden shortcuts within the walls too! Navy brass would be rolling in their grave if they weren't ambling around in hordes of the reanimated dead..."
-
-loadingTipAircraft14_title,Failed Quest ?
-loadingTipAircraft14,"Want to continue your mission after you have died?  You can continue your mission by crafting the Mission using Dukes."
-
-loadingTipAircraft15_title,Permadeath?
-loadingTipAircraft15,"Want to continue your mission after you have died? You may choose death penalties in the game options."
-
-dishongTowerBundle,Aircraft Carrier Challenge Starter Items,,
-dishongTowerBundleDesc,Starter items for the Aircraft carrier challenge.,,
-
+============================================================
 
 Welcome,"Started The Aircraft Carrier Challenge"
-
-tutorialTipQuest01,"Don't know how I got in this U-boat but I'm glad I did, the ground outside messed me up real quick! Someone had to have helped me but where are they? Looks like I'm here to stay, If I can find them maybe we can help each other find a safe haven. No matter what, I need supplies, I have barely enough food and water for the rest of the day, glad I found this backpack with some basic tools and weapons to give me a fighting chance.\n\nYou must survive, by doing missions ,looting and crafting everything you need to build an UH-60 Helicopter to make your escape from the carrier to complete your [ff7f27]FINAL MISSION[-].\n\nIf  [ff7f27]ANYONE[-] dies the mission is over [cd5c5c]PERMADEATH CHALLENGE[-] [ff7f27] however[-], in a large group this is not practical so you may now come back [FFFF00]injured[-] to complete your mission. This is for bragging rights!" 
-
-tutorialTipQuest02,"Our [FFFF00]TRADER[-] has come under [FF0000]ASSAULT[-]! \n\nI have never seen so many zombies! \n\nLet's grab some more [FFFF00]AMMO AND PROVISIONS[-] and get this bird [FF0000]IN THE AIR![-]  \n\nThis Mission is optional, You can talk to Trader or finish the mission Soldier!! \n\nThis is just for bragging rights, and good luck!"/>
-
-tutorialTipQuest03,"[FFFF00]STORAGE BOXES[-] will disappear on the [FFFF00]OIL TANKER [-]once the mission is started, however items in the [FFFF00]UH-60 ARE SAFE[-] and will not disappear."/>
-
-tutorialTipQuest04,"If you have any [FFFF00]STORAGE BOXES[-] or [FFFF00]PLAYER BLOCKS[-] in the [FFFF00]ARMY DEPOT AREA[-] they will [FFFF00]VANISH.[-]\n\nPlease make sure they are [FFFF00]REMOVED[-] before you [FFFF00]PROCEED[-] with this mission. \n\nShould you fail this mission you may craft another by using [FFFF00]Dukes."/>
-
-tutorialTipQuest05,"If you have any [FFFF00]STORAGE BOXES[-] or [FFFF00]PLAYER BLOCKS[-] in the [FFFF00]BRIDGE AREA[-] they will [FFFF00]VANISH.[-] \n\nPlease make sure they are [FFFF00]REMOVED[-] before you [FFFF00]PROCEED[-] with this mission.\n\nShould you fail this mission you may craft another by using [FFFF00]Dukes."/>
-
+tutorialTipQuest01,"Don't know how I got in this U-boat but I'm glad I did, the ground outside messed me up real quick! Someone had to have helped me but where are they? Looks like I'm here to stay, If I can find them maybe we can help each other find a safe haven. No matter what, I need supplies, I have barely enough food and water for the rest of the day, glad I found this backpack with some basic tools and weapons to give me a fighting chance.\n\nYou must survive, by doing missions ,looting and crafting everything you need to build an UH-60 Helicopter to make your escape from the carrier to complete your [ff7f27]FINAL MISSION[-].\n\nIf  [ff7f27]ANYONE[-] dies the mission is over [cd5c5c]PERMADEATH CHALLENGE[-] [ff7f27] however[-], in a large group this is not practical so you may now come back [FFFF00]injured[-] to complete your mission. This is for bragging rights!"
+tutorialTipQuest02,"Our [FFFF00]TRADER[-] has come under [FF0000]ASSAULT[-]! \n\nI have never seen so many zombies! \n\nLet's grab some more [FFFF00]AMMO AND PROVISIONS[-] and get this bird [FF0000]IN THE AIR![-]  \n\nThis Mission is optional, You can talk to Trader or finish the mission Soldier!! \n\nThis is just for bragging rights, and good luck!"
+tutorialTipQuest03,"[FFFF00]STORAGE BOXES[-] will disappear on the [FFFF00]DESTROYER [-]once the mission is started, however items in the [FFFF00]UH-60 ARE SAFE[-] and will not disappear."
+tutorialTipQuest04,"If you have any [FFFF00]STORAGE BOXES[-] or [FFFF00]PLAYER BLOCKS[-] in the [FFFF00]ARMY DEPOT AREA[-] they will [FFFF00]VANISH.[-]\n\nPlease make sure they are [FFFF00]REMOVED[-] before you [FFFF00]PROCEED[-] with this mission. \n\nShould you fail this mission you may craft another by using [FFFF00]Dukes."
+tutorialTipQuest05,"If you have any [FFFF00]STORAGE BOXES[-] or [FFFF00]PLAYER BLOCKS[-] in the [FFFF00]BRIDGE AREA[-] they will [FFFF00]VANISH.[-] \n\nPlease make sure they are [FFFF00]REMOVED[-] before you [FFFF00]PROCEED[-] with this mission.\n\nShould you fail this mission you may craft another by using [FFFF00]Dukes."
 Challenge_Starting,"Welcome aboard"
 Challenge_Starting_subtitle,"Play Nice!"
 Challenge_Starting_description,"This is a permadeath Challenge."
-
 challenge_StartingCarrier,"Welcome aboard Petty officer 2nd class!"
 challenge_StartingCarrier_subtitle,"Your first objective."
 challenge_StartingCarrier_description,"Head to medical on Deck 10, just below the Mess Hall, also if you are to survive and escape you will need to eliminate and loot zombies."
-
+challenge_StartingCarrier_offer,"Head to medical on Deck 10, just below the Mess Hall, and speak with the survivor there."
 quest_CarrierChallenge1,"Find a survivor"
 quest_CarrierChallenge1_subtitle,"Head to medical"
 quest_CarrierChallenge1_description,"Head to medical on Deck 10 just below the Mess Hall. Also, get yourself healed, you look pretty messed up after all those zombies."
-
 quest_CarrierChallenge01,"Mission Bob's Blueprint"
 quest_CarrierChallenge01_subtitle,"Find Bob's Blueprint"
-quest_CarrierChallenge01_description,"Bob told me he found plans for a chopper in the Army Depot, maybe you can head down there, he may have left it there.  Also, If you have any [FFFF00]STORAGE BOXES[-] or [FFFF00]PLAYER BLOCKS[-] in the [FFFF00]ARMY DEPOT AREA[-] they will [FFFF00]VANISH.[-] Please make sure they are [FFFF00]REMOVED[-] before you [FFFF00]PROCEED[-] with this mission."
-
+quest_CarrierChallenge01_description,"Bob told me he found plans for a UH-60 in the Army Depot, maybe you can head down there, he may have left it there.  Also, If you have any [FFFF00]STORAGE BOXES[-] or [FFFF00]PLAYER BLOCKS[-] in the [FFFF00]ARMY DEPOT AREA[-] they will [FFFF00]VANISH.[-] Please make sure they are [FFFF00]REMOVED[-] before you [FFFF00]PROCEED[-] with this mission."
 quest_CarrierChallenge03,"Restore Power to the bridge"
 quest_CarrierChallenge03_subtitle,"Restore Bridge Operation Systems"
 quest_CarrierChallenge03_description,"Just had a thought, we're going to need radar support, can you restore the power to the Bridge Operation Systems?  Also, If you have any [FFFF00]STORAGE BOXES[-] or [FFFF00]PLAYER BLOCKS[-] in the [FFFF00]BRIDGE AREA[-] they will [FFFF00]VANISH.[-] Please make sure they are [FFFF00]REMOVED[-] before you [FFFF00]PROCEED[-] with this mission. "
 quest_CarrierChallenge03_offer,"Just had a thought, we're going to need radar support, can you restore the power to the Bridge Operation Systems?"
-
 quest_CarrierChallengeDestroyer,"Support ship needs assist!"
-quest_CarrierChallengeDestroyer_subtitle,"Night OPS: Oil Tanker"
-quest_CarrierChallengeDestroyer_description,"Our support ship has lost main power and has come under assault, restore main power and wait for further orders. You may want to stock up on AMMO and gear up, now get loaded up and head out! Pick up you UH-60 , if you fail there is no way back to the oil tanker this is for a larger group and not permadeath."
-
-quest_CarrierChallengeDestroyer2,"Head over to the Trader"
-quest_CarrierChallengeDestroyer2_subtitle,"Help our Trader"
-quest_CarrierChallengeDestroyer2_description,"Our Trader has come under assault! Clear the zombies, and then talk to the Trader. And Hey, try not to blow up to much ."
-
+quest_CarrierChallengeDestroyer_subtitle,"Night OPS: Destroyer"
+quest_CarrierChallengeDestroyer_description,"Our support ship has lost main power and has come under assault, restore main power and wait for further orders. You may want to stock up on AMMO and gear up, now get loaded up and head out! Pick up your UH-60 , if you fail there is no way back to the Destroyer this is for a larger group and not permadeath."
+quest_CarrierChallengeDestroyer_offer,"Our support ship has lost main power and come under assault. Gear up and restore their main power."
 Challenge_Completion,"Challenge Complete"
 Challenge_Completion_subtitle,"Congrats!"
 Challenge_Completion_description,"Congrats."
+Congrats,"Defended Joel — Challenge Complete"
+Congrats_message,"You stood your ground, fought off the horde, and helped Trader Joel survive the Aircraft Carrier Challenge! GG!! Thank you for playing! If you are up for another challenge, please try [FFFF00]Destroyer of Dreams High Seas[-] on the 7D2D Mod Launcher by Sphereii or on 7daystodiemods.com."
+quest_WalkAway_ending_message,"You turned your back on Joel and walked away from the Aircraft Carrier Challenge! You survived—but left the outpost to its fate. GG!! Thank you for playing! If you are up for another challenge, please try [FFFF00]Destroyer of Dreams High Seas[-] on the 7D2D Mod Launcher by Sphereii or on 7daystodiemods.com."
+quest_TraderChoice,A Final Decision
+quest_TraderChoice_subtitle,Meet Joel at the Outpost
+quest_TraderChoice_description,Travel to the trader outpost and speak with Joel. The infected are closing in—you will have to decide whether to stand and fight or walk away.
+quest_TraderChoice_offer,Joel is pinned down at the outpost. Head over there and decide what comes next.
+quest_TraderChoice_completion,The horde is right outside the perimeter. Will you stay and defend Joel, or walk away while you still can?
+quest_DefendTrader,Defend the Trader
+quest_DefendTrader_subtitle,Hold the Outpost
+quest_DefendTrader_description,Activate the rally point and clear every infected hostiles attacking Joel's outpost.
+quest_DefendTrader_offer,"Stand your ground and clear out the horde attacking Trader Joel's outpost."
+quest_DefendTrader_completion,"You cleared the horde and saved the outpost! Speak with Trader Joel."
+quest_WalkAway,Walk Away
+quest_WalkAway_subtitle,Leave the Outpost Behind
+quest_WalkAway_description,Turn your back on the fight and leave the outpost to its fate.
+quest_WalkAway_offer,"Turn your back on the outpost and walk away into the wasteland."
 
-Congrats,"Carrier Challenge Complete"
-Congrats_message,"Congrats!  You have completed the Aircraft Carrier Challenge! GG!! Thank you for playing! If you are up for another challenge Please try the [FFFF00] Destroyer of Dreams High Seas [-] on the  7D2D Mod launcher by Sphereii or on 7daystodiemods.com"
+============================================================
 
+
+10. LOADING SCREEN TIPS (loadingscreen.xml)
+
+
+============================================================
+
+loadingTipAircraft1_title,Seeds
+loadingTipAircraft1,"All seed crafting is unlocked by default, and several seeds only require a couple of food items to craft. There are NO usable farm plots pre-built aboard the carrier—you'll have to craft your own if you want a galley garden."
+loadingTipAircraft2_title,Empty Jars
+loadingTipAircraft2,"Jar return should be set to ZERO in your game options. Empty jars aren't returned automatically—scavenge them from galley stores or smelt sand in a forge to craft your own."
+loadingTipAircraft3_title,Crafting Magazines
+loadingTipAircraft3,"Crafting progression relies on finding and reading Crafting Skill Magazines—which are capped at level 30 for this challenge. Any books or magazines found are shared across your squad, so read everything you scavenge."
+loadingTipAircraft4_title,Encumbered?
+loadingTipAircraft4,"Scavenging is critical to escaping the carrier, so you have a larger pack—and a much higher risk of becoming encumbered. Greed and heavy rucksacks are the #1 cause of death aboard the ship."
+loadingTipAircraft5_title,Fresh Water
+loadingTipAircraft5,"Running dry? Keep an eye out for damaged dew collectors around the hanger bay deck—they usually have a pool of usable water nearby."
+loadingTipAircraft6_title,Shipboard Resources
+loadingTipAircraft6,"Raw materials are tight aboard the carrier, but everything needed to escape can be looted or crafted. Check recipes for EVERYTHING—even old cash has crafting uses. Rare items like acid can be crafted, or looted from zombies alongside antibiotics and beakers."
+loadingTipAircraft7_title,Workstations & Vehicles
+loadingTipAircraft7,"All crafting skills cap at level 30, letting you unlock advanced workstations, crucibles, and UH-60 parts faster once you scavenge enough magazines from shipboard crates and zombies."
+loadingTipAircraft8_title,Going Overboard
+loadingTipAircraft8,"Trying to abandon ship by any method other than an UH-60 helicopter is strongly discouraged. The ocean and surrounding shore are lethal and will end your run immediately."
+loadingTipAircraft9_title,Lost Below Decks?
+loadingTipAircraft9,"Not sure which deck or compartment to clear next? Check your quest logs or the bulkhead maps posted throughout the carrier. Let's be real though—sailors never ask for directions or read the manual!"
+loadingTipAircraft10_title,Special Thanks
+loadingTipAircraft10,"Special thanks to w00kien00kie for the custom code, Khelldon for the custom menu, and Frantic_Dan for UI ideas."
+loadingTipAircraft11_title,Horde Night
+loadingTipAircraft11,"Blood Moon horde nights—better suck it up, Sailor! Make sure Horde Frequency is set to every 7 days in your game options. There's nowhere to run when the dead swarm the flight deck."
+loadingTipAircraft12_title,Improvised Gathering
+loadingTipAircraft12,"Resource gathering works differently aboard a steel warship. Clay soil, for example, can be harvested from officer quarters' potted plants, broken planters, and rubble piles."
+loadingTipAircraft13_title,Search Every Bulkhead
+loadingTipAircraft13,"For a Navy warship, this carrier is packed with crawlspaces, maintenance tunnels, and hidden stashes. Rumor has it there are secret shortcuts behind the bulkheads too—Navy brass would roll in their graves if they weren't shambling around the hangar bay."
+loadingTipAircraft14_title,Failed a Mission?
+loadingTipAircraft14,"Died mid-op and failed a mission? You don't have to scrap the run—you can craft a replacement mission schematic using Dukes."
+loadingTipAircraft15_title,Permadeath Rules
+loadingTipAircraft15,"Playing solo or want an unforgiving hardcore run? You can customize death penalties (including full permadeath) in your game options before deploying."
+loadingTipAircraft16_title,Sea Water & Salt
+loadingTipAircraft16,"Open water around the carrier is pure sea water. Boil it down in a campfire with a cooking pot to harvest Sea Salt—essential for curing canned meats and brining pickles that boost hunger and hydration."
+
+loadingTipAircraft17_title,Shipboard Rations
+loadingTipAircraft17,"Grow fresh cucumbers in your galley farm plots to craft refreshing Cucumber Water, Sea-Brined Pickles, and Tuna & Pickle Sandwiches—vital for stretching scarce rations during long deck operations."
+
+loadingTipAircraft18_title,Specialized Workstations
+loadingTipAircraft18,"Salvage and build specialized shipboard stations like the Turning Lathe, Drill Press, Weapon Workbench, and Steel Workbench. Weapon, armor, and vehicle mods are crafted on the Milling Machine."
+
+loadingTipAircraft19_title,Commando Breachers
+loadingTipAircraft19,"Locked steel bulkheads blocking your path? Keep an eye out for single-use Commando Breachers to shatter reinforced doors in a single strike—and carry Band Aids or bandages to stop heavy internal bleeding."
