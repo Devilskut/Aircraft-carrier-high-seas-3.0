@@ -13,6 +13,35 @@ Arleigh_Burke_Destroyer_Bow,USS Arleigh Burke DDG 51
 Arleigh_Burke_Destroyer_Stern,USS Arleigh Burke DDG 51
 oil_tanker,Oil Tanker
 
+buffDeckMastName,RADAR MAST - TOP TOWER
+buffDeckMastDesc,Highest point of the carrier island. Exposed to extreme wind and aerial threats.
+buffDeck01Name,DECK 01 - NAVIGATION BRIDGE
+buffDeck01Desc,Main command bridge and Pri-Fly flight control tower.
+buffDeck02Name,DECK 02 - FLAG BRIDGE
+buffDeck02Desc,Admiral and air-wing command quarters below the main bridge.
+buffDeck03Name,DECK 03 - COMBAT DIRECTION CENTER
+buffDeck03Desc,Radar operations, communications, and chart rooms.
+buffDeck04Name,DECK 04 - UPPER ISLAND
+buffDeck04Desc,Upper island superstructure and utility compartments.
+buffDeck05Name,DECK 05 - ISLAND BASE
+buffDeck05Desc,Flight deck access level of the island superstructure.
+buffDeck06Name,DECK 06 - FLIGHT DECK
+buffDeck06Desc,Main aircraft launch and recovery deck.
+buffDeck07Name,DECK 07 - GALLERY DECK
+buffDeck07Desc,Catwalks, ready rooms, and weapons control directly beneath the flight deck.
+buffDeck08Name,DECK 08 - UPPER HANGAR BAY
+buffDeck08Desc,Upper maintenance catwalks and overhead cranes inside the hangar.
+buffDeck09Name,DECK 09 - HANGAR DECK
+buffDeck09Desc,Main enclosed aircraft storage and repair bay.
+buffDeck10Name,DECK 10 - SECOND DECK (MEDICAL & MESS)
+buffDeck10Desc,Shipboard sickbay, galley, and crew mess halls.
+buffDeck11Name,DECK 11 - THIRD DECK (BERTHING)
+buffDeck11Desc,Enlisted crew berthing and damage-control lockers.
+buffDeck12Name,DECK 12 - FOURTH DECK (STOREROOMS)
+buffDeck12Desc,Deep shipboard supply holds and auxiliary machinery.
+buffDeck13Name,DECK 13 - BILGE & ENGINEERING
+buffDeck13Desc,Lowest hull compartment housing main propulsion and bilge pumps.
+
 # ============================================================
 # 2. ITEMS - WEAPONS, AMMO & TOOLS (items.xml)
 # ============================================================
@@ -96,6 +125,24 @@ CATAPULTSYSTEMSCHIEFdesc,"You view this containment failure aboard the carrier s
 HAZMAT DECK SURVIVOR,Hazmat Deck Survivor
 HazmatDeckSurvivorDesc,"The bioweapon quarantine failed, but your physiology completely adapted to the pathogen, transforming you into the ultimate close-quarters combat asset. You refuse to hide behind blast doors or rely on automated defense networks; you let the brutal meat-grinder of the carrier's steel interior forge your body into a fortress of absolute endurance. Operating with an unnaturally accelerated healing factor, you act as a localized storm either boxing hostiles into paste in tight companionways or locking your boots to the flight deck as an unstoppable, walking machine-gun turret.[FF4F00] Pack gives Pipe Machine Gun and Knuckle Wraps.[-]"
 
+clothingT1Title,Tier 1 Deck Crew Clothing
+clothingT2Title,Tier 2 Flight Deck Clothing
+clothingT3Title,Tier 3 Arctic Sea-Duty Clothing
+clothingT1Desc,Standard-issue shipboard cotton layers salvaged from crew berthing to take the edge off chilly steel corridors and humid engine spaces.
+clothingT2Desc,Leather-reinforced flight deck foul-weather gear built to shield carrier personnel from biting sea spray and blistering top-deck heat.
+clothingT3Desc,Heavy-duty military-grade thermal naval gear engineered for extreme North Atlantic gales and sub-zero open-ocean conditions.
+clothingHeadT1,Deck Crew Watch Cap
+clothingOutfitT1,Deck Crew Coveralls
+clothingHandsT1,Deck Crew Work Gloves
+clothingFeetT1,Deck Crew Deck Shoes
+clothingHeadT2,Flight Deck Cranial Liner
+clothingOutfitT2,Flight Deck Foul-Weather Jacket
+clothingHandsT2,Flight Deck Rigging Gloves
+clothingFeetT2,Flight Deck Sea Boots
+clothingHeadT3,Arctic Sea-Duty Balaclava
+clothingOutfitT3,Arctic Sea-Duty Exposure Suit
+clothingHandsT3,Arctic Sea-Duty Insulated Gauntlets
+clothingFeetT3,Arctic Sea-Duty Cold-Weather Boots
 LumberJack,Lumberjack Armor Set
 LumberJackDesc,"Head-Wood harvest, Outfit-Backpack slots, Gloves-Axe Dmg+, Boots-Stamina Regen (run), Bonus- Less Stam W Axe."
 Preacher,Preacher Armor Set
@@ -236,6 +283,9 @@ vehiclesT2,Tier 2: Oil
 vehiclesT3,Tier 3: Gas Cans
 vehiclesT4,Tier 4: Acid
 vehiclesT5,Tier 5: Flight
+clothingT1Title,Tier 1 Insulated Clothing
+clothingT2Title,Tier 2 Insulated Clothing
+clothingT3Title,Tier 3 Insulated Clothing
 
 ============================================================
 
@@ -604,8 +654,8 @@ loadingTipAircraft8_title,Going Overboard
 loadingTipAircraft8,"Trying to abandon ship by any method other than an UH-60 helicopter is strongly discouraged. The ocean and surrounding shore are lethal and will end your run immediately."
 loadingTipAircraft9_title,Lost Below Decks?
 loadingTipAircraft9,"Not sure which deck or compartment to clear next? Check your quest logs or the bulkhead maps posted throughout the carrier. Let's be real though—sailors never ask for directions or read the manual!"
-loadingTipAircraft10_title,Special Thanks
-loadingTipAircraft10,"Special thanks to w00kien00kie for the custom code, Khelldon for the custom menu, and Frantic_Dan for UI ideas."
+loadingTipAircraft10_title,Shipboard Rations
+loadingTipAircraft10,"Grow fresh cucumbers in your galley farm plots to craft refreshing Cucumber Water, Sea-Brined Pickles, and Tuna & Pickle Sandwiches—vital for stretching scarce rations during long deck operations."
 loadingTipAircraft11_title,Horde Night
 loadingTipAircraft11,"Blood Moon horde nights—better suck it up, Sailor! Make sure Horde Frequency is set to every 7 days in your game options. There's nowhere to run when the dead swarm the flight deck."
 loadingTipAircraft12_title,Improvised Gathering
@@ -619,11 +669,3 @@ loadingTipAircraft15,"Playing solo or want an unforgiving hardcore run? You can 
 loadingTipAircraft16_title,Sea Water & Salt
 loadingTipAircraft16,"Open water around the carrier is pure sea water. Boil it down in a campfire with a cooking pot to harvest Sea Salt—essential for curing canned meats and brining pickles that boost hunger and hydration."
 
-loadingTipAircraft17_title,Shipboard Rations
-loadingTipAircraft17,"Grow fresh cucumbers in your galley farm plots to craft refreshing Cucumber Water, Sea-Brined Pickles, and Tuna & Pickle Sandwiches—vital for stretching scarce rations during long deck operations."
-
-loadingTipAircraft18_title,Specialized Workstations
-loadingTipAircraft18,"Salvage and build specialized shipboard stations like the Turning Lathe, Drill Press, Weapon Workbench, and Steel Workbench. Weapon, armor, and vehicle mods are crafted on the Milling Machine."
-
-loadingTipAircraft19_title,Commando Breachers
-loadingTipAircraft19,"Locked steel bulkheads blocking your path? Keep an eye out for single-use Commando Breachers to shatter reinforced doors in a single strike—and carry Band Aids or bandages to stop heavy internal bleeding."

@@ -634,24 +634,6 @@
 			</property>
 		</item>
 
-		<item name="meleeToolCommandoBreacher">
-			<property name="Extends" value="meleeToolRepairT1ClawHammer" param1="CustomIcon"/>
-			<property name="CustomIcon" value="meleeToolSalvageT1Wrench"/>
-			<property name="CustomIconTint" value="6900D2"/>
-			<property name="Tags" value="tool,melee,lightTool"/>
-			<property name="Meshfile" value="@:Other/Items/Tools/wrenchPrefab.prefab"/>
-			<property name="Material" value="Msteel"/>
-			<property name="Stacknumber" value="1"/>
-			<property name="EconomicValue" value="250"/>
-			<effect_group name="meleeToolCommandoBreacher" tiered="false">
-				<passive_effect name="EntityDamage" operation="base_set" value="5"/>
-				<passive_effect name="BlockDamage" operation="base_set" value="1000000"/>
-				<passive_effect name="AttacksPerMinute" operation="base_set" value="60"/>
-				<passive_effect name="StaminaLoss" operation="base_set" value="5" tags="primary"/>
-				<passive_effect name="DegradationMax" operation="base_set" value="1"/>
-				<passive_effect name="DegradationPerUse" operation="base_set" value="1"/>
-			</effect_group>
-		</item>
 		</append>
 
 	<remove xpath="/items/item[@name='questRewardGyrocopterPartsBundle']" />
@@ -1608,8 +1590,10 @@
 			</property>
 		</item>
 	</append>
+
 	<insertafter xpath="/items/item[@name]/property[1]">
 		<property name="CreativeMode" value="None"/>
 	</insertafter>
-	<set xpath="/items/item//property[@name='CreativeMode']/@value">None</set>
+	<set xpath="/items/item//property[@name='CreativeMode']/@value">None</set> 
+	
 </configs>

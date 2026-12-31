@@ -6,169 +6,218 @@
 		<e n="Devils_Pup" p="1"/>
 		<e n="Colonel Sanders" p="1"/>		
 	</append>
-	
+
+	<append xpath="/entitygroups/entitygroup[@name='ZombieSoldierGroup']">
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
+		<e n="Devils_Pup" p="1"/>
+		<e n="Colonel Sanders" p="1"/>
+	</append>
+
+	<append xpath="/entitygroups/entitygroup[@name='zombieSoldierGroupGS1']">
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
+		<e n="Devils_Pup" p="1"/>
+		<e n="Colonel Sanders" p="1"/>
+	</append >
+
+	<append xpath="/entitygroups/entitygroup[@name='zombieSoldierGroupGS50']">
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
+		<e n="Devils_Pup" p="1"/>
+		<e n="Colonel Sanders" p="1"/>
+	</append >
+
+	<append xpath="/entitygroups/entitygroup[@name='zombieSoldierGroupGS100']">
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
+		<e n="Devils_Pup" p="1"/>
+		<e n="Colonel Sanders" p="1"/>
+	</append >
+
+	<append xpath="/entitygroups/entitygroup[@name='zombieSoldierGroupGS200']">
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
+		<e n="Devils_Pup" p="1"/>
+		<e n="Colonel Sanders" p="1"/>
+	</append >
+
+	<append xpath="/entitygroups/entitygroup[@name='zombieSoldierGroupGS400']">
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
+		<e n="Devils_Pup" p="1"/>
+		<e n="Colonel Sanders" p="1"/>
+	</append >
+
+	<append xpath="/entitygroups/entitygroup[@name='zombieSoldierGroupGS800']">
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
+		<e n="Devils_Pup" p="1"/>
+		<e n="Colonel Sanders" p="1"/>
+	</append >
+
 	<append xpath="/entitygroups/entitygroup[@name='ZombieGhostTownGroup']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 		
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieGhostTownGroupGS1']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieGhostTownGroupGS50']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieGhostTownGroupGS100']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieGhostTownGroupGS200']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieGhostTownGroupGS400']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieGhostTownGroupGS800']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='HospitalGroup']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='zombieHospitalGroupGS1']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='zombieHospitalGroupGS50']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='zombieHospitalGroupGS100']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='zombieHospitalGroupGS200']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='zombieHospitalGroupGS400']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='zombieHospitalGroupGS800']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieBikerBarGroup']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieBikerBarGroupGS1']">	
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieBikerBarGroupGS50']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieBikerBarGroupGS100']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieBikerBarGroupGS200']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieBikerBarGroupGS400']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieBikerBarGroupGS800']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieNightClubGroup']">
-		<e n="MicroTech" p="0.4"/>		
+		<e n="MicroTech" p="1"/>		
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieNightClubGroupGS1']">
 
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieNightClubGroupGS50']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieNightClubGroupGS100']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieNightClubGroupGS200']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieNightClubGroupGS400']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieNightClubGroupGS800']">
-		<e n="MicroTech" p="0.4"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieSpecialInfectedGroup']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 		
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieSpecialInfectedGroupGS1']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieSpecialInfectedGroupGS50']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieSpecialInfectedGroupGS100']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieSpecialInfectedGroupGS200']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieSpecialInfectedGroupGS400']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='ZombieSpecialInfectedGroupGS800']">
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-		<e n="MicroTech" p="0.4"/>
+		<e n="zombieKamikazeBurnt" p="1"/>
+		<e n="MicroTech" p="1"/>
 	</append >
 	
 	<append xpath="/entitygroups/entitygroup[@name='WolfPack']">
@@ -691,14 +740,6 @@
 	</append >
 
 	<append xpath="/entitygroups/entitygroup[@name='sleeperHordeStageGS524']" >
-		<e n="Devils_Pup" p="1"/>
-		<e n="FlippinMonkey" p="1"/>
-		<e n="MicroTech" p="1"/>
-		<e n="Colonel Sanders" p="1"/>
-		<e n="zombieKamikazeBurnt" p="0.4"/>
-	</append >
-
-	<append xpath="/entitygroups/entitygroup[@name='sleeperHordeStageGS5']" >
 		<e n="Devils_Pup" p="1"/>
 		<e n="FlippinMonkey" p="1"/>
 		<e n="MicroTech" p="1"/>

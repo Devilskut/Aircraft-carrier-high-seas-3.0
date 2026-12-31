@@ -208,8 +208,75 @@
 		
 		<recipe name="resourceSalt" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="30">
             <ingredient name="drinkJarRiverWater" count="1"/>
-        </recipe>	
-	</append>
+        </recipe>
+	  
+		  <!-- *** T1 CLOTHING *** -->
+		  <recipe name="clothingHeadT1" count="1" craft_time="15" tags="learnable">
+			  <ingredient name="resourceCloth" count="4"/>
+			  <ingredient name="resourceSewingKit" count="1"/>
+		  </recipe>
+		  <recipe name="clothingOutfitT1" count="1" craft_time="20" tags="learnable">
+			  <ingredient name="resourceCloth" count="8"/>
+			  <ingredient name="resourceSewingKit" count="1"/>
+		  </recipe>
+		  <recipe name="clothingHandsT1" count="1" craft_time="15" tags="learnable">
+			  <ingredient name="resourceCloth" count="4"/>
+			  <ingredient name="resourceSewingKit" count="1"/>
+		  </recipe>
+		  <recipe name="clothingFeetT1" count="1" craft_time="15" tags="learnable">
+			  <ingredient name="resourceCloth" count="4"/>
+			  <ingredient name="resourceSewingKit" count="1"/>
+		  </recipe>
+
+		  <!-- *** T2 CLOTHING *** -->
+		  <recipe name="clothingHeadT2" count="1" craft_time="25" craft_area="workbench" tags="workbenchCrafting,learnable">
+			  <ingredient name="resourceCloth" count="8"/>
+			  <ingredient name="resourceLeather" count="4"/>
+			  <ingredient name="resourceSewingKit" count="1"/>
+		  </recipe>
+		  <recipe name="clothingOutfitT2" count="1" craft_time="30" craft_area="workbench" tags="workbenchCrafting,learnable">
+			  <ingredient name="resourceCloth" count="12"/>
+			  <ingredient name="resourceLeather" count="8"/>
+			  <ingredient name="resourceSewingKit" count="2"/>
+		  </recipe>
+		  <recipe name="clothingHandsT2" count="1" craft_time="25" craft_area="workbench" tags="workbenchCrafting,learnable">
+			  <ingredient name="resourceCloth" count="8"/>
+			  <ingredient name="resourceLeather" count="4"/>
+			  <ingredient name="resourceSewingKit" count="1"/>
+		  </recipe>
+		  <recipe name="clothingFeetT2" count="1" craft_time="25" craft_area="workbench" tags="workbenchCrafting,learnable">
+			  <ingredient name="resourceCloth" count="8"/>
+			  <ingredient name="resourceLeather" count="4"/>
+			  <ingredient name="resourceSewingKit" count="1"/>
+		  </recipe>
+
+	  <!-- *** T3 CLOTHING *** -->
+	  <recipe name="clothingHeadT3" count="1" craft_time="35" craft_area="workbench" tags="workbenchCrafting,learnable">
+		  <ingredient name="resourceCloth" count="12"/>
+		  <ingredient name="resourceLeather" count="8"/>
+		  <ingredient name="resourceDuctTape" count="2"/>
+		  <ingredient name="resourceSewingKit" count="2"/>
+	  </recipe>
+	  <recipe name="clothingOutfitT3" count="1" craft_time="45" craft_area="workbench" tags="workbenchCrafting,learnable">
+		  <ingredient name="resourceCloth" count="16"/>
+		  <ingredient name="resourceLeather" count="12"/>
+		  <ingredient name="resourceDuctTape" count="4"/>
+		  <ingredient name="resourceSewingKit" count="2"/>
+	  </recipe>
+	  <recipe name="clothingHandsT3" count="1" craft_time="35" craft_area="workbench" tags="workbenchCrafting,learnable">
+		  <ingredient name="resourceCloth" count="12"/>
+		  <ingredient name="resourceLeather" count="8"/>
+		  <ingredient name="resourceDuctTape" count="2"/>
+		  <ingredient name="resourceSewingKit" count="2"/>
+	  </recipe>
+	  <recipe name="clothingFeetT3" count="1" craft_time="35" craft_area="workbench" tags="workbenchCrafting,learnable">
+		  <ingredient name="resourceCloth" count="12"/>
+		  <ingredient name="resourceLeather" count="8"/>
+		  <ingredient name="resourceDuctTape" count="2"/>
+		  <ingredient name="resourceSewingKit" count="2"/>
+	  </recipe>
+  </append>
+	
   <remove xpath="/recipes/recipe[@name='drinkJarBoiledWater' and ingredient[@name='drinkJarRiverWater']]"/>
 
 	<append xpath="/recipes/recipe[@name='foodGrilledMeat']">
@@ -270,8 +337,6 @@
   <removeattribute xpath="/recipes/recipe[@name='plantedHop1']/@tags" />
   <set xpath="/recipes/recipe[@name='plantedHop1']/ingredient/@count">2</set>
 
-  <set xpath="/recipes/recipe[starts-with(@name, 'mod')]/@craft_area">millingMachine</set>
-	
   <remove xpath="//recipe[@name='vehicleGyrocopterPlaceable']" />
   <remove xpath="//recipe[@name='vehicleBicycleChassis']"/>
   <remove xpath="//recipe[@name='vehicleBicyclePlaceable']"/>

@@ -47,7 +47,7 @@
 			<Donate></Donate>
 			<DownloadMode>Clone</DownloadMode>
 			<Downloads>
-				<Download>https://github.com/Devilskut/Aircraft-carrier-high-seas-3.0</Download>
+				<Download>https://github.com/Devilskut/Aircraft-carrier-high-seas-3.0.git</Download>
 			</Downloads>
 		</Server>
 	</ServerGroup>

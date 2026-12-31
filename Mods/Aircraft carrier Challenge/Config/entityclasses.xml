@@ -555,7 +555,7 @@
 			<property name="Parent" value="Backpack"/>
 			<property name="IsEnemyEntity" value="false"/>
 			<property name="TimeStayAfterDeath" value="800"/>
-			<property name="LootList" value="zombiejoe"/>
+			<property name="LootList" value="zombieJoe"/>
 			<property name="Faction" value="none"/>
 		</entity_class>
 
@@ -607,7 +607,7 @@
 			<property name="Parent" value="Backpack"/>
 			<property name="IsEnemyEntity" value="false"/>
 			<property name="TimeStayAfterDeath" value="800"/>
-			<property name="LootList" value="ZombieWightFeral"/>
+			<property name="LootList" value="zombieWightFeral"/>
 			<property name="Faction" value="none"/>
 		</entity_class>
 
@@ -638,7 +638,7 @@
 		</entity_class>
 
 		<entity_class name="Party Bag">
-			<property name="Class" value="EntityLootContainer"/>
+		<property name="Class" value="EntityLootContainer"/>
 			<property name="UserSpawnType" value="Menu"/>
 			<property name="Mesh" value="@:Entities/LootContainers/zpackGoldPrefab.prefab"/>
 			<property name="ModelType" value="Custom"/>
@@ -646,7 +646,7 @@
 			<property name="Parent" value="Backpack"/>
 			<property name="IsEnemyEntity" value="false"/>
 			<property name="TimeStayAfterDeath" value="800"/>
-			<property name="LootList" value="zombiePartyGirl"/>
+			<property name="LootList" value="zombiePartygirl"/>
 			<property name="Faction" value="none"/>
 		</entity_class>
 
@@ -808,8 +808,7 @@
 			<property name="UserSpawnType" value="Menu"/>
 			<property name="Tags" value="entity,zombie,walker,feral"/>
 			<property name="SoundSpawn" value="Ambient_Loops/a_fire_embersmoke_sm_lp"/>
-			<!--		<property name="LootDropEntityClass" value="Bio Bag"/>
-			<property name="LootDropProb" value="0.15"/> -->
+			
 			<!-- Gameplay zombieBurntFeral -->
 			<property name="DismemberMultiplierHead" value=".7"/>
 			<property name="DismemberMultiplierArms" value=".7"/>
@@ -821,11 +820,8 @@
 			<!-- slim, feral -->
 			<property name="JumpMaxDistance" value="4.6, 5"/>
 			<property name="HandItem" value="meleeHandZombieBurningFeral"/>
-			<property name="ExperienceGain" value="750"/>
-			<!-- XP grunt feral -->
-			<property name="LootDropProb" value="0.00"/>
+			<property name="ExperienceGain" value="750"/>	
 			<!-- Feral -->
-
 			<effect_group name="Base Effects">
 				<passive_effect name="HealthMax" operation="base_set" value="400"/>
 				<triggered_effect trigger="onSelfFirstSpawn" action="AddBuff" target="self" buff="Kamikaze_FeralZombie"/>
@@ -835,9 +831,6 @@
 		<entity_class name="zombieKamikazeBurntRadiated" extends="zombieBurntRadiated">
 			<property name="UserSpawnType" value="Menu"/>
 			<property name="Tags" value="entity,zombie,walker,feral,radiated"/>
-			<!--<property name="ParticleOnSpawn" value="@:ParticleEffects/RadiatedParticlesOnMesh.prefab" param1="SetShapeToMesh0"/>-->
-			<!--	<property name="LootDropEntityClass" value="Bio Bag"/>
-			<property name="LootDropProb" value="0.15"/> -->
 			<!-- Gameplay zombieBurntRadiated -->
 			<property name="DismemberMultiplierHead" value=".4"/>
 			<property name="DismemberMultiplierArms" value=".4"/>
@@ -847,7 +840,6 @@
 			<!-- Radiated -->
 			<property name="ExperienceGain" value="1200"/>
 			<!-- XP grunt radiated -->
-
 			<effect_group name="Base Effects">
 				<passive_effect name="HealthMax" operation="base_set" value="700"/>
 				<triggered_effect trigger="onSelfFirstSpawn" action="AddBuff" target="self" buff="Kamikaze_RadiatedZombie"/>

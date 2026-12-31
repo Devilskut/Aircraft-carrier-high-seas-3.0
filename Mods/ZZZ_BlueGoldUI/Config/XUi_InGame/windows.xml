@@ -16,5 +16,5 @@
 	<set xpath="//window[@name='HUDLeftStatBars']//rect[@stat_type='Health']//sprite[@name='BarContent']/@color">245, 75, 35, 140</set>
 	<set xpath="//window[@name='HUDLeftStatBars']//rect[@stat_type='Health']//sprite[@name='background']/@color">0, 0, 0, 140</set>
 	<set xpath="//window[@name='windowTargetBar']//sprite[@name='BarContent']/@color">210, 30, 30, 255</set>
-
+	
 </configs>
